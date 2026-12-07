@@ -1,0 +1,3950 @@
+{
+  "dataset": "as568_dimensions_si",
+  "version": "2026.12",
+  "license": "MIT",
+  "note": "Public-reference nominal dimensions for preliminary engineering sizing and gland calculations. Verify final tolerances against official SAE AS568 / ISO 3601-1 standards.",
+  "reference_url": "https://oxxring.com/pages/size-guide",
+  "count": 394,
+  "rows": [
+    {
+      "dash": "001",
+      "designation": "AS568-001",
+      "id_mm": 0.74,
+      "cs_mm": 1.02,
+      "od_mm": 2.78,
+      "id_in": 0.029,
+      "cs_in": 0.04,
+      "od_in": 0.109
+    },
+    {
+      "dash": "002",
+      "designation": "AS568-002",
+      "id_mm": 1.07,
+      "cs_mm": 1.27,
+      "od_mm": 3.61,
+      "id_in": 0.042,
+      "cs_in": 0.05,
+      "od_in": 0.142
+    },
+    {
+      "dash": "003",
+      "designation": "AS568-003",
+      "id_mm": 1.42,
+      "cs_mm": 1.52,
+      "od_mm": 4.46,
+      "id_in": 0.056,
+      "cs_in": 0.06,
+      "od_in": 0.176
+    },
+    {
+      "dash": "004",
+      "designation": "AS568-004",
+      "id_mm": 1.78,
+      "cs_mm": 1.78,
+      "od_mm": 5.34,
+      "id_in": 0.07,
+      "cs_in": 0.07,
+      "od_in": 0.21
+    },
+    {
+      "dash": "005",
+      "designation": "AS568-005",
+      "id_mm": 2.57,
+      "cs_mm": 1.78,
+      "od_mm": 6.13,
+      "id_in": 0.101,
+      "cs_in": 0.07,
+      "od_in": 0.241
+    },
+    {
+      "dash": "006",
+      "designation": "AS568-006",
+      "id_mm": 2.9,
+      "cs_mm": 1.78,
+      "od_mm": 6.46,
+      "id_in": 0.114,
+      "cs_in": 0.07,
+      "od_in": 0.254
+    },
+    {
+      "dash": "007",
+      "designation": "AS568-007",
+      "id_mm": 3.68,
+      "cs_mm": 1.78,
+      "od_mm": 7.24,
+      "id_in": 0.145,
+      "cs_in": 0.07,
+      "od_in": 0.285
+    },
+    {
+      "dash": "008",
+      "designation": "AS568-008",
+      "id_mm": 4.47,
+      "cs_mm": 1.78,
+      "od_mm": 8.03,
+      "id_in": 0.176,
+      "cs_in": 0.07,
+      "od_in": 0.316
+    },
+    {
+      "dash": "009",
+      "designation": "AS568-009",
+      "id_mm": 5.28,
+      "cs_mm": 1.78,
+      "od_mm": 8.84,
+      "id_in": 0.208,
+      "cs_in": 0.07,
+      "od_in": 0.348
+    },
+    {
+      "dash": "010",
+      "designation": "AS568-010",
+      "id_mm": 6.07,
+      "cs_mm": 1.78,
+      "od_mm": 9.63,
+      "id_in": 0.239,
+      "cs_in": 0.07,
+      "od_in": 0.379
+    },
+    {
+      "dash": "011",
+      "designation": "AS568-011",
+      "id_mm": 7.65,
+      "cs_mm": 1.78,
+      "od_mm": 11.21,
+      "id_in": 0.301,
+      "cs_in": 0.07,
+      "od_in": 0.441
+    },
+    {
+      "dash": "012",
+      "designation": "AS568-012",
+      "id_mm": 9.25,
+      "cs_mm": 1.78,
+      "od_mm": 12.81,
+      "id_in": 0.364,
+      "cs_in": 0.07,
+      "od_in": 0.504
+    },
+    {
+      "dash": "013",
+      "designation": "AS568-013",
+      "id_mm": 10.82,
+      "cs_mm": 1.78,
+      "od_mm": 14.38,
+      "id_in": 0.426,
+      "cs_in": 0.07,
+      "od_in": 0.566
+    },
+    {
+      "dash": "014",
+      "designation": "AS568-014",
+      "id_mm": 12.42,
+      "cs_mm": 1.78,
+      "od_mm": 15.98,
+      "id_in": 0.489,
+      "cs_in": 0.07,
+      "od_in": 0.629
+    },
+    {
+      "dash": "015",
+      "designation": "AS568-015",
+      "id_mm": 14.0,
+      "cs_mm": 1.78,
+      "od_mm": 17.56,
+      "id_in": 0.551,
+      "cs_in": 0.07,
+      "od_in": 0.691
+    },
+    {
+      "dash": "016",
+      "designation": "AS568-016",
+      "id_mm": 15.6,
+      "cs_mm": 1.78,
+      "od_mm": 19.16,
+      "id_in": 0.614,
+      "cs_in": 0.07,
+      "od_in": 0.754
+    },
+    {
+      "dash": "017",
+      "designation": "AS568-017",
+      "id_mm": 17.17,
+      "cs_mm": 1.78,
+      "od_mm": 20.73,
+      "id_in": 0.676,
+      "cs_in": 0.07,
+      "od_in": 0.816
+    },
+    {
+      "dash": "018",
+      "designation": "AS568-018",
+      "id_mm": 18.77,
+      "cs_mm": 1.78,
+      "od_mm": 22.33,
+      "id_in": 0.739,
+      "cs_in": 0.07,
+      "od_in": 0.879
+    },
+    {
+      "dash": "019",
+      "designation": "AS568-019",
+      "id_mm": 20.35,
+      "cs_mm": 1.78,
+      "od_mm": 23.91,
+      "id_in": 0.801,
+      "cs_in": 0.07,
+      "od_in": 0.941
+    },
+    {
+      "dash": "020",
+      "designation": "AS568-020",
+      "id_mm": 21.95,
+      "cs_mm": 1.78,
+      "od_mm": 25.51,
+      "id_in": 0.864,
+      "cs_in": 0.07,
+      "od_in": 1.004
+    },
+    {
+      "dash": "021",
+      "designation": "AS568-021",
+      "id_mm": 23.52,
+      "cs_mm": 1.78,
+      "od_mm": 27.08,
+      "id_in": 0.926,
+      "cs_in": 0.07,
+      "od_in": 1.066
+    },
+    {
+      "dash": "022",
+      "designation": "AS568-022",
+      "id_mm": 25.12,
+      "cs_mm": 1.78,
+      "od_mm": 28.68,
+      "id_in": 0.989,
+      "cs_in": 0.07,
+      "od_in": 1.129
+    },
+    {
+      "dash": "023",
+      "designation": "AS568-023",
+      "id_mm": 26.7,
+      "cs_mm": 1.78,
+      "od_mm": 30.26,
+      "id_in": 1.051,
+      "cs_in": 0.07,
+      "od_in": 1.191
+    },
+    {
+      "dash": "024",
+      "designation": "AS568-024",
+      "id_mm": 28.3,
+      "cs_mm": 1.78,
+      "od_mm": 31.86,
+      "id_in": 1.114,
+      "cs_in": 0.07,
+      "od_in": 1.254
+    },
+    {
+      "dash": "025",
+      "designation": "AS568-025",
+      "id_mm": 29.87,
+      "cs_mm": 1.78,
+      "od_mm": 33.43,
+      "id_in": 1.176,
+      "cs_in": 0.07,
+      "od_in": 1.316
+    },
+    {
+      "dash": "026",
+      "designation": "AS568-026",
+      "id_mm": 31.47,
+      "cs_mm": 1.78,
+      "od_mm": 35.03,
+      "id_in": 1.239,
+      "cs_in": 0.07,
+      "od_in": 1.379
+    },
+    {
+      "dash": "027",
+      "designation": "AS568-027",
+      "id_mm": 33.05,
+      "cs_mm": 1.78,
+      "od_mm": 36.61,
+      "id_in": 1.301,
+      "cs_in": 0.07,
+      "od_in": 1.441
+    },
+    {
+      "dash": "028",
+      "designation": "AS568-028",
+      "id_mm": 34.65,
+      "cs_mm": 1.78,
+      "od_mm": 38.21,
+      "id_in": 1.364,
+      "cs_in": 0.07,
+      "od_in": 1.504
+    },
+    {
+      "dash": "029",
+      "designation": "AS568-029",
+      "id_mm": 37.82,
+      "cs_mm": 1.78,
+      "od_mm": 41.38,
+      "id_in": 1.489,
+      "cs_in": 0.07,
+      "od_in": 1.629
+    },
+    {
+      "dash": "030",
+      "designation": "AS568-030",
+      "id_mm": 41.0,
+      "cs_mm": 1.78,
+      "od_mm": 44.56,
+      "id_in": 1.614,
+      "cs_in": 0.07,
+      "od_in": 1.754
+    },
+    {
+      "dash": "031",
+      "designation": "AS568-031",
+      "id_mm": 44.17,
+      "cs_mm": 1.78,
+      "od_mm": 47.73,
+      "id_in": 1.739,
+      "cs_in": 0.07,
+      "od_in": 1.879
+    },
+    {
+      "dash": "032",
+      "designation": "AS568-032",
+      "id_mm": 47.35,
+      "cs_mm": 1.78,
+      "od_mm": 50.91,
+      "id_in": 1.864,
+      "cs_in": 0.07,
+      "od_in": 2.004
+    },
+    {
+      "dash": "033",
+      "designation": "AS568-033",
+      "id_mm": 50.52,
+      "cs_mm": 1.78,
+      "od_mm": 54.08,
+      "id_in": 1.989,
+      "cs_in": 0.07,
+      "od_in": 2.129
+    },
+    {
+      "dash": "034",
+      "designation": "AS568-034",
+      "id_mm": 53.7,
+      "cs_mm": 1.78,
+      "od_mm": 57.26,
+      "id_in": 2.114,
+      "cs_in": 0.07,
+      "od_in": 2.254
+    },
+    {
+      "dash": "035",
+      "designation": "AS568-035",
+      "id_mm": 56.87,
+      "cs_mm": 1.78,
+      "od_mm": 60.43,
+      "id_in": 2.239,
+      "cs_in": 0.07,
+      "od_in": 2.379
+    },
+    {
+      "dash": "036",
+      "designation": "AS568-036",
+      "id_mm": 60.05,
+      "cs_mm": 1.78,
+      "od_mm": 63.61,
+      "id_in": 2.364,
+      "cs_in": 0.07,
+      "od_in": 2.504
+    },
+    {
+      "dash": "037",
+      "designation": "AS568-037",
+      "id_mm": 63.22,
+      "cs_mm": 1.78,
+      "od_mm": 66.78,
+      "id_in": 2.489,
+      "cs_in": 0.07,
+      "od_in": 2.629
+    },
+    {
+      "dash": "038",
+      "designation": "AS568-038",
+      "id_mm": 66.4,
+      "cs_mm": 1.78,
+      "od_mm": 69.96,
+      "id_in": 2.614,
+      "cs_in": 0.07,
+      "od_in": 2.754
+    },
+    {
+      "dash": "039",
+      "designation": "AS568-039",
+      "id_mm": 69.57,
+      "cs_mm": 1.78,
+      "od_mm": 73.13,
+      "id_in": 2.739,
+      "cs_in": 0.07,
+      "od_in": 2.879
+    },
+    {
+      "dash": "040",
+      "designation": "AS568-040",
+      "id_mm": 72.75,
+      "cs_mm": 1.78,
+      "od_mm": 76.31,
+      "id_in": 2.864,
+      "cs_in": 0.07,
+      "od_in": 3.004
+    },
+    {
+      "dash": "041",
+      "designation": "AS568-041",
+      "id_mm": 75.92,
+      "cs_mm": 1.78,
+      "od_mm": 79.48,
+      "id_in": 2.989,
+      "cs_in": 0.07,
+      "od_in": 3.129
+    },
+    {
+      "dash": "042",
+      "designation": "AS568-042",
+      "id_mm": 82.27,
+      "cs_mm": 1.78,
+      "od_mm": 85.83,
+      "id_in": 3.239,
+      "cs_in": 0.07,
+      "od_in": 3.379
+    },
+    {
+      "dash": "043",
+      "designation": "AS568-043",
+      "id_mm": 88.62,
+      "cs_mm": 1.78,
+      "od_mm": 92.18,
+      "id_in": 3.489,
+      "cs_in": 0.07,
+      "od_in": 3.629
+    },
+    {
+      "dash": "044",
+      "designation": "AS568-044",
+      "id_mm": 94.97,
+      "cs_mm": 1.78,
+      "od_mm": 98.53,
+      "id_in": 3.739,
+      "cs_in": 0.07,
+      "od_in": 3.879
+    },
+    {
+      "dash": "045",
+      "designation": "AS568-045",
+      "id_mm": 101.32,
+      "cs_mm": 1.78,
+      "od_mm": 104.88,
+      "id_in": 3.989,
+      "cs_in": 0.07,
+      "od_in": 4.129
+    },
+    {
+      "dash": "046",
+      "designation": "AS568-046",
+      "id_mm": 107.67,
+      "cs_mm": 1.78,
+      "od_mm": 111.23,
+      "id_in": 4.239,
+      "cs_in": 0.07,
+      "od_in": 4.379
+    },
+    {
+      "dash": "047",
+      "designation": "AS568-047",
+      "id_mm": 114.02,
+      "cs_mm": 1.78,
+      "od_mm": 117.58,
+      "id_in": 4.489,
+      "cs_in": 0.07,
+      "od_in": 4.629
+    },
+    {
+      "dash": "048",
+      "designation": "AS568-048",
+      "id_mm": 120.37,
+      "cs_mm": 1.78,
+      "od_mm": 123.93,
+      "id_in": 4.739,
+      "cs_in": 0.07,
+      "od_in": 4.879
+    },
+    {
+      "dash": "049",
+      "designation": "AS568-049",
+      "id_mm": 126.72,
+      "cs_mm": 1.78,
+      "od_mm": 130.28,
+      "id_in": 4.989,
+      "cs_in": 0.07,
+      "od_in": 5.129
+    },
+    {
+      "dash": "050",
+      "designation": "AS568-050",
+      "id_mm": 133.07,
+      "cs_mm": 1.78,
+      "od_mm": 136.63,
+      "id_in": 5.239,
+      "cs_in": 0.07,
+      "od_in": 5.379
+    },
+    {
+      "dash": "102",
+      "designation": "AS568-102",
+      "id_mm": 1.24,
+      "cs_mm": 2.62,
+      "od_mm": 6.48,
+      "id_in": 0.049,
+      "cs_in": 0.103,
+      "od_in": 0.255
+    },
+    {
+      "dash": "103",
+      "designation": "AS568-103",
+      "id_mm": 2.06,
+      "cs_mm": 2.62,
+      "od_mm": 7.3,
+      "id_in": 0.081,
+      "cs_in": 0.103,
+      "od_in": 0.287
+    },
+    {
+      "dash": "104",
+      "designation": "AS568-104",
+      "id_mm": 2.84,
+      "cs_mm": 2.62,
+      "od_mm": 8.08,
+      "id_in": 0.112,
+      "cs_in": 0.103,
+      "od_in": 0.318
+    },
+    {
+      "dash": "105",
+      "designation": "AS568-105",
+      "id_mm": 3.63,
+      "cs_mm": 2.62,
+      "od_mm": 8.87,
+      "id_in": 0.143,
+      "cs_in": 0.103,
+      "od_in": 0.349
+    },
+    {
+      "dash": "106",
+      "designation": "AS568-106",
+      "id_mm": 4.42,
+      "cs_mm": 2.62,
+      "od_mm": 9.66,
+      "id_in": 0.174,
+      "cs_in": 0.103,
+      "od_in": 0.38
+    },
+    {
+      "dash": "107",
+      "designation": "AS568-107",
+      "id_mm": 5.23,
+      "cs_mm": 2.62,
+      "od_mm": 10.47,
+      "id_in": 0.206,
+      "cs_in": 0.103,
+      "od_in": 0.412
+    },
+    {
+      "dash": "108",
+      "designation": "AS568-108",
+      "id_mm": 6.02,
+      "cs_mm": 2.62,
+      "od_mm": 11.26,
+      "id_in": 0.237,
+      "cs_in": 0.103,
+      "od_in": 0.443
+    },
+    {
+      "dash": "109",
+      "designation": "AS568-109",
+      "id_mm": 7.59,
+      "cs_mm": 2.62,
+      "od_mm": 12.83,
+      "id_in": 0.299,
+      "cs_in": 0.103,
+      "od_in": 0.505
+    },
+    {
+      "dash": "110",
+      "designation": "AS568-110",
+      "id_mm": 9.19,
+      "cs_mm": 2.62,
+      "od_mm": 14.43,
+      "id_in": 0.362,
+      "cs_in": 0.103,
+      "od_in": 0.568
+    },
+    {
+      "dash": "111",
+      "designation": "AS568-111",
+      "id_mm": 10.77,
+      "cs_mm": 2.62,
+      "od_mm": 16.01,
+      "id_in": 0.424,
+      "cs_in": 0.103,
+      "od_in": 0.63
+    },
+    {
+      "dash": "112",
+      "designation": "AS568-112",
+      "id_mm": 12.37,
+      "cs_mm": 2.62,
+      "od_mm": 17.61,
+      "id_in": 0.487,
+      "cs_in": 0.103,
+      "od_in": 0.693
+    },
+    {
+      "dash": "113",
+      "designation": "AS568-113",
+      "id_mm": 13.94,
+      "cs_mm": 2.62,
+      "od_mm": 19.18,
+      "id_in": 0.549,
+      "cs_in": 0.103,
+      "od_in": 0.755
+    },
+    {
+      "dash": "114",
+      "designation": "AS568-114",
+      "id_mm": 15.54,
+      "cs_mm": 2.62,
+      "od_mm": 20.78,
+      "id_in": 0.612,
+      "cs_in": 0.103,
+      "od_in": 0.818
+    },
+    {
+      "dash": "115",
+      "designation": "AS568-115",
+      "id_mm": 17.12,
+      "cs_mm": 2.62,
+      "od_mm": 22.36,
+      "id_in": 0.674,
+      "cs_in": 0.103,
+      "od_in": 0.88
+    },
+    {
+      "dash": "116",
+      "designation": "AS568-116",
+      "id_mm": 18.72,
+      "cs_mm": 2.62,
+      "od_mm": 23.96,
+      "id_in": 0.737,
+      "cs_in": 0.103,
+      "od_in": 0.943
+    },
+    {
+      "dash": "117",
+      "designation": "AS568-117",
+      "id_mm": 20.29,
+      "cs_mm": 2.62,
+      "od_mm": 25.53,
+      "id_in": 0.799,
+      "cs_in": 0.103,
+      "od_in": 1.005
+    },
+    {
+      "dash": "118",
+      "designation": "AS568-118",
+      "id_mm": 21.89,
+      "cs_mm": 2.62,
+      "od_mm": 27.13,
+      "id_in": 0.862,
+      "cs_in": 0.103,
+      "od_in": 1.068
+    },
+    {
+      "dash": "119",
+      "designation": "AS568-119",
+      "id_mm": 23.47,
+      "cs_mm": 2.62,
+      "od_mm": 28.71,
+      "id_in": 0.924,
+      "cs_in": 0.103,
+      "od_in": 1.13
+    },
+    {
+      "dash": "120",
+      "designation": "AS568-120",
+      "id_mm": 25.07,
+      "cs_mm": 2.62,
+      "od_mm": 30.31,
+      "id_in": 0.987,
+      "cs_in": 0.103,
+      "od_in": 1.193
+    },
+    {
+      "dash": "121",
+      "designation": "AS568-121",
+      "id_mm": 26.64,
+      "cs_mm": 2.62,
+      "od_mm": 31.88,
+      "id_in": 1.049,
+      "cs_in": 0.103,
+      "od_in": 1.255
+    },
+    {
+      "dash": "122",
+      "designation": "AS568-122",
+      "id_mm": 28.24,
+      "cs_mm": 2.62,
+      "od_mm": 33.48,
+      "id_in": 1.112,
+      "cs_in": 0.103,
+      "od_in": 1.318
+    },
+    {
+      "dash": "123",
+      "designation": "AS568-123",
+      "id_mm": 29.82,
+      "cs_mm": 2.62,
+      "od_mm": 35.06,
+      "id_in": 1.174,
+      "cs_in": 0.103,
+      "od_in": 1.38
+    },
+    {
+      "dash": "124",
+      "designation": "AS568-124",
+      "id_mm": 31.42,
+      "cs_mm": 2.62,
+      "od_mm": 36.66,
+      "id_in": 1.237,
+      "cs_in": 0.103,
+      "od_in": 1.443
+    },
+    {
+      "dash": "125",
+      "designation": "AS568-125",
+      "id_mm": 32.99,
+      "cs_mm": 2.62,
+      "od_mm": 38.23,
+      "id_in": 1.299,
+      "cs_in": 0.103,
+      "od_in": 1.505
+    },
+    {
+      "dash": "126",
+      "designation": "AS568-126",
+      "id_mm": 34.59,
+      "cs_mm": 2.62,
+      "od_mm": 39.83,
+      "id_in": 1.362,
+      "cs_in": 0.103,
+      "od_in": 1.568
+    },
+    {
+      "dash": "127",
+      "designation": "AS568-127",
+      "id_mm": 36.17,
+      "cs_mm": 2.62,
+      "od_mm": 41.41,
+      "id_in": 1.424,
+      "cs_in": 0.103,
+      "od_in": 1.63
+    },
+    {
+      "dash": "128",
+      "designation": "AS568-128",
+      "id_mm": 37.77,
+      "cs_mm": 2.62,
+      "od_mm": 43.01,
+      "id_in": 1.487,
+      "cs_in": 0.103,
+      "od_in": 1.693
+    },
+    {
+      "dash": "129",
+      "designation": "AS568-129",
+      "id_mm": 39.34,
+      "cs_mm": 2.62,
+      "od_mm": 44.58,
+      "id_in": 1.549,
+      "cs_in": 0.103,
+      "od_in": 1.755
+    },
+    {
+      "dash": "130",
+      "designation": "AS568-130",
+      "id_mm": 40.94,
+      "cs_mm": 2.62,
+      "od_mm": 46.18,
+      "id_in": 1.612,
+      "cs_in": 0.103,
+      "od_in": 1.818
+    },
+    {
+      "dash": "131",
+      "designation": "AS568-131",
+      "id_mm": 42.52,
+      "cs_mm": 2.62,
+      "od_mm": 47.76,
+      "id_in": 1.674,
+      "cs_in": 0.103,
+      "od_in": 1.88
+    },
+    {
+      "dash": "132",
+      "designation": "AS568-132",
+      "id_mm": 44.12,
+      "cs_mm": 2.62,
+      "od_mm": 49.36,
+      "id_in": 1.737,
+      "cs_in": 0.103,
+      "od_in": 1.943
+    },
+    {
+      "dash": "133",
+      "designation": "AS568-133",
+      "id_mm": 45.69,
+      "cs_mm": 2.62,
+      "od_mm": 50.93,
+      "id_in": 1.799,
+      "cs_in": 0.103,
+      "od_in": 2.005
+    },
+    {
+      "dash": "134",
+      "designation": "AS568-134",
+      "id_mm": 47.29,
+      "cs_mm": 2.62,
+      "od_mm": 52.53,
+      "id_in": 1.862,
+      "cs_in": 0.103,
+      "od_in": 2.068
+    },
+    {
+      "dash": "135",
+      "designation": "AS568-135",
+      "id_mm": 48.89,
+      "cs_mm": 2.62,
+      "od_mm": 54.13,
+      "id_in": 1.925,
+      "cs_in": 0.103,
+      "od_in": 2.131
+    },
+    {
+      "dash": "136",
+      "designation": "AS568-136",
+      "id_mm": 50.47,
+      "cs_mm": 2.62,
+      "od_mm": 55.71,
+      "id_in": 1.987,
+      "cs_in": 0.103,
+      "od_in": 2.193
+    },
+    {
+      "dash": "137",
+      "designation": "AS568-137",
+      "id_mm": 52.07,
+      "cs_mm": 2.62,
+      "od_mm": 57.31,
+      "id_in": 2.05,
+      "cs_in": 0.103,
+      "od_in": 2.256
+    },
+    {
+      "dash": "138",
+      "designation": "AS568-138",
+      "id_mm": 53.64,
+      "cs_mm": 2.62,
+      "od_mm": 58.88,
+      "id_in": 2.112,
+      "cs_in": 0.103,
+      "od_in": 2.318
+    },
+    {
+      "dash": "139",
+      "designation": "AS568-139",
+      "id_mm": 55.24,
+      "cs_mm": 2.62,
+      "od_mm": 60.48,
+      "id_in": 2.175,
+      "cs_in": 0.103,
+      "od_in": 2.381
+    },
+    {
+      "dash": "140",
+      "designation": "AS568-140",
+      "id_mm": 56.82,
+      "cs_mm": 2.62,
+      "od_mm": 62.06,
+      "id_in": 2.237,
+      "cs_in": 0.103,
+      "od_in": 2.443
+    },
+    {
+      "dash": "141",
+      "designation": "AS568-141",
+      "id_mm": 58.42,
+      "cs_mm": 2.62,
+      "od_mm": 63.66,
+      "id_in": 2.3,
+      "cs_in": 0.103,
+      "od_in": 2.506
+    },
+    {
+      "dash": "142",
+      "designation": "AS568-142",
+      "id_mm": 59.99,
+      "cs_mm": 2.62,
+      "od_mm": 65.23,
+      "id_in": 2.362,
+      "cs_in": 0.103,
+      "od_in": 2.568
+    },
+    {
+      "dash": "143",
+      "designation": "AS568-143",
+      "id_mm": 61.59,
+      "cs_mm": 2.62,
+      "od_mm": 66.83,
+      "id_in": 2.425,
+      "cs_in": 0.103,
+      "od_in": 2.631
+    },
+    {
+      "dash": "144",
+      "designation": "AS568-144",
+      "id_mm": 63.17,
+      "cs_mm": 2.62,
+      "od_mm": 68.41,
+      "id_in": 2.487,
+      "cs_in": 0.103,
+      "od_in": 2.693
+    },
+    {
+      "dash": "145",
+      "designation": "AS568-145",
+      "id_mm": 64.77,
+      "cs_mm": 2.62,
+      "od_mm": 70.01,
+      "id_in": 2.55,
+      "cs_in": 0.103,
+      "od_in": 2.756
+    },
+    {
+      "dash": "146",
+      "designation": "AS568-146",
+      "id_mm": 66.34,
+      "cs_mm": 2.62,
+      "od_mm": 71.58,
+      "id_in": 2.612,
+      "cs_in": 0.103,
+      "od_in": 2.818
+    },
+    {
+      "dash": "147",
+      "designation": "AS568-147",
+      "id_mm": 67.94,
+      "cs_mm": 2.62,
+      "od_mm": 73.18,
+      "id_in": 2.675,
+      "cs_in": 0.103,
+      "od_in": 2.881
+    },
+    {
+      "dash": "148",
+      "designation": "AS568-148",
+      "id_mm": 69.52,
+      "cs_mm": 2.62,
+      "od_mm": 74.76,
+      "id_in": 2.737,
+      "cs_in": 0.103,
+      "od_in": 2.943
+    },
+    {
+      "dash": "149",
+      "designation": "AS568-149",
+      "id_mm": 71.12,
+      "cs_mm": 2.62,
+      "od_mm": 76.36,
+      "id_in": 2.8,
+      "cs_in": 0.103,
+      "od_in": 3.006
+    },
+    {
+      "dash": "150",
+      "designation": "AS568-150",
+      "id_mm": 72.69,
+      "cs_mm": 2.62,
+      "od_mm": 77.93,
+      "id_in": 2.862,
+      "cs_in": 0.103,
+      "od_in": 3.068
+    },
+    {
+      "dash": "151",
+      "designation": "AS568-151",
+      "id_mm": 75.87,
+      "cs_mm": 2.62,
+      "od_mm": 81.11,
+      "id_in": 2.987,
+      "cs_in": 0.103,
+      "od_in": 3.193
+    },
+    {
+      "dash": "152",
+      "designation": "AS568-152",
+      "id_mm": 82.22,
+      "cs_mm": 2.62,
+      "od_mm": 87.46,
+      "id_in": 3.237,
+      "cs_in": 0.103,
+      "od_in": 3.443
+    },
+    {
+      "dash": "153",
+      "designation": "AS568-153",
+      "id_mm": 88.57,
+      "cs_mm": 2.62,
+      "od_mm": 93.81,
+      "id_in": 3.487,
+      "cs_in": 0.103,
+      "od_in": 3.693
+    },
+    {
+      "dash": "154",
+      "designation": "AS568-154",
+      "id_mm": 94.92,
+      "cs_mm": 2.62,
+      "od_mm": 100.16,
+      "id_in": 3.737,
+      "cs_in": 0.103,
+      "od_in": 3.943
+    },
+    {
+      "dash": "155",
+      "designation": "AS568-155",
+      "id_mm": 101.27,
+      "cs_mm": 2.62,
+      "od_mm": 106.51,
+      "id_in": 3.987,
+      "cs_in": 0.103,
+      "od_in": 4.193
+    },
+    {
+      "dash": "156",
+      "designation": "AS568-156",
+      "id_mm": 107.62,
+      "cs_mm": 2.62,
+      "od_mm": 112.86,
+      "id_in": 4.237,
+      "cs_in": 0.103,
+      "od_in": 4.443
+    },
+    {
+      "dash": "157",
+      "designation": "AS568-157",
+      "id_mm": 113.97,
+      "cs_mm": 2.62,
+      "od_mm": 119.21,
+      "id_in": 4.487,
+      "cs_in": 0.103,
+      "od_in": 4.693
+    },
+    {
+      "dash": "158",
+      "designation": "AS568-158",
+      "id_mm": 120.32,
+      "cs_mm": 2.62,
+      "od_mm": 125.56,
+      "id_in": 4.737,
+      "cs_in": 0.103,
+      "od_in": 4.943
+    },
+    {
+      "dash": "159",
+      "designation": "AS568-159",
+      "id_mm": 126.67,
+      "cs_mm": 2.62,
+      "od_mm": 131.91,
+      "id_in": 4.987,
+      "cs_in": 0.103,
+      "od_in": 5.193
+    },
+    {
+      "dash": "160",
+      "designation": "AS568-160",
+      "id_mm": 133.02,
+      "cs_mm": 2.62,
+      "od_mm": 138.26,
+      "id_in": 5.237,
+      "cs_in": 0.103,
+      "od_in": 5.443
+    },
+    {
+      "dash": "161",
+      "designation": "AS568-161",
+      "id_mm": 139.37,
+      "cs_mm": 2.62,
+      "od_mm": 144.61,
+      "id_in": 5.487,
+      "cs_in": 0.103,
+      "od_in": 5.693
+    },
+    {
+      "dash": "162",
+      "designation": "AS568-162",
+      "id_mm": 145.72,
+      "cs_mm": 2.62,
+      "od_mm": 150.96,
+      "id_in": 5.737,
+      "cs_in": 0.103,
+      "od_in": 5.943
+    },
+    {
+      "dash": "163",
+      "designation": "AS568-163",
+      "id_mm": 152.07,
+      "cs_mm": 2.62,
+      "od_mm": 157.31,
+      "id_in": 5.987,
+      "cs_in": 0.103,
+      "od_in": 6.193
+    },
+    {
+      "dash": "164",
+      "designation": "AS568-164",
+      "id_mm": 158.42,
+      "cs_mm": 2.62,
+      "od_mm": 163.66,
+      "id_in": 6.237,
+      "cs_in": 0.103,
+      "od_in": 6.443
+    },
+    {
+      "dash": "165",
+      "designation": "AS568-165",
+      "id_mm": 164.77,
+      "cs_mm": 2.62,
+      "od_mm": 170.01,
+      "id_in": 6.487,
+      "cs_in": 0.103,
+      "od_in": 6.693
+    },
+    {
+      "dash": "166",
+      "designation": "AS568-166",
+      "id_mm": 171.12,
+      "cs_mm": 2.62,
+      "od_mm": 176.36,
+      "id_in": 6.737,
+      "cs_in": 0.103,
+      "od_in": 6.943
+    },
+    {
+      "dash": "167",
+      "designation": "AS568-167",
+      "id_mm": 177.47,
+      "cs_mm": 2.62,
+      "od_mm": 182.71,
+      "id_in": 6.987,
+      "cs_in": 0.103,
+      "od_in": 7.193
+    },
+    {
+      "dash": "168",
+      "designation": "AS568-168",
+      "id_mm": 183.82,
+      "cs_mm": 2.62,
+      "od_mm": 189.06,
+      "id_in": 7.237,
+      "cs_in": 0.103,
+      "od_in": 7.443
+    },
+    {
+      "dash": "169",
+      "designation": "AS568-169",
+      "id_mm": 190.17,
+      "cs_mm": 2.62,
+      "od_mm": 195.41,
+      "id_in": 7.487,
+      "cs_in": 0.103,
+      "od_in": 7.693
+    },
+    {
+      "dash": "170",
+      "designation": "AS568-170",
+      "id_mm": 196.52,
+      "cs_mm": 2.62,
+      "od_mm": 201.76,
+      "id_in": 7.737,
+      "cs_in": 0.103,
+      "od_in": 7.943
+    },
+    {
+      "dash": "171",
+      "designation": "AS568-171",
+      "id_mm": 202.87,
+      "cs_mm": 2.62,
+      "od_mm": 208.11,
+      "id_in": 7.987,
+      "cs_in": 0.103,
+      "od_in": 8.193
+    },
+    {
+      "dash": "172",
+      "designation": "AS568-172",
+      "id_mm": 209.22,
+      "cs_mm": 2.62,
+      "od_mm": 214.46,
+      "id_in": 8.237,
+      "cs_in": 0.103,
+      "od_in": 8.443
+    },
+    {
+      "dash": "173",
+      "designation": "AS568-173",
+      "id_mm": 215.57,
+      "cs_mm": 2.62,
+      "od_mm": 220.81,
+      "id_in": 8.487,
+      "cs_in": 0.103,
+      "od_in": 8.693
+    },
+    {
+      "dash": "174",
+      "designation": "AS568-174",
+      "id_mm": 221.92,
+      "cs_mm": 2.62,
+      "od_mm": 227.16,
+      "id_in": 8.737,
+      "cs_in": 0.103,
+      "od_in": 8.943
+    },
+    {
+      "dash": "175",
+      "designation": "AS568-175",
+      "id_mm": 228.27,
+      "cs_mm": 2.62,
+      "od_mm": 233.51,
+      "id_in": 8.987,
+      "cs_in": 0.103,
+      "od_in": 9.193
+    },
+    {
+      "dash": "176",
+      "designation": "AS568-176",
+      "id_mm": 234.62,
+      "cs_mm": 2.62,
+      "od_mm": 239.86,
+      "id_in": 9.237,
+      "cs_in": 0.103,
+      "od_in": 9.443
+    },
+    {
+      "dash": "177",
+      "designation": "AS568-177",
+      "id_mm": 240.97,
+      "cs_mm": 2.62,
+      "od_mm": 246.21,
+      "id_in": 9.487,
+      "cs_in": 0.103,
+      "od_in": 9.693
+    },
+    {
+      "dash": "178",
+      "designation": "AS568-178",
+      "id_mm": 247.32,
+      "cs_mm": 2.62,
+      "od_mm": 252.56,
+      "id_in": 9.737,
+      "cs_in": 0.103,
+      "od_in": 9.943
+    },
+    {
+      "dash": "201",
+      "designation": "AS568-201",
+      "id_mm": 4.34,
+      "cs_mm": 3.53,
+      "od_mm": 11.4,
+      "id_in": 0.171,
+      "cs_in": 0.139,
+      "od_in": 0.449
+    },
+    {
+      "dash": "202",
+      "designation": "AS568-202",
+      "id_mm": 5.94,
+      "cs_mm": 3.53,
+      "od_mm": 13.0,
+      "id_in": 0.234,
+      "cs_in": 0.139,
+      "od_in": 0.512
+    },
+    {
+      "dash": "203",
+      "designation": "AS568-203",
+      "id_mm": 7.52,
+      "cs_mm": 3.53,
+      "od_mm": 14.58,
+      "id_in": 0.296,
+      "cs_in": 0.139,
+      "od_in": 0.574
+    },
+    {
+      "dash": "204",
+      "designation": "AS568-204",
+      "id_mm": 9.12,
+      "cs_mm": 3.53,
+      "od_mm": 16.18,
+      "id_in": 0.359,
+      "cs_in": 0.139,
+      "od_in": 0.637
+    },
+    {
+      "dash": "205",
+      "designation": "AS568-205",
+      "id_mm": 10.69,
+      "cs_mm": 3.53,
+      "od_mm": 17.75,
+      "id_in": 0.421,
+      "cs_in": 0.139,
+      "od_in": 0.699
+    },
+    {
+      "dash": "206",
+      "designation": "AS568-206",
+      "id_mm": 12.29,
+      "cs_mm": 3.53,
+      "od_mm": 19.35,
+      "id_in": 0.484,
+      "cs_in": 0.139,
+      "od_in": 0.762
+    },
+    {
+      "dash": "207",
+      "designation": "AS568-207",
+      "id_mm": 13.87,
+      "cs_mm": 3.53,
+      "od_mm": 20.93,
+      "id_in": 0.546,
+      "cs_in": 0.139,
+      "od_in": 0.824
+    },
+    {
+      "dash": "208",
+      "designation": "AS568-208",
+      "id_mm": 15.47,
+      "cs_mm": 3.53,
+      "od_mm": 22.53,
+      "id_in": 0.609,
+      "cs_in": 0.139,
+      "od_in": 0.887
+    },
+    {
+      "dash": "209",
+      "designation": "AS568-209",
+      "id_mm": 17.04,
+      "cs_mm": 3.53,
+      "od_mm": 24.1,
+      "id_in": 0.671,
+      "cs_in": 0.139,
+      "od_in": 0.949
+    },
+    {
+      "dash": "210",
+      "designation": "AS568-210",
+      "id_mm": 18.64,
+      "cs_mm": 3.53,
+      "od_mm": 25.7,
+      "id_in": 0.734,
+      "cs_in": 0.139,
+      "od_in": 1.012
+    },
+    {
+      "dash": "211",
+      "designation": "AS568-211",
+      "id_mm": 20.22,
+      "cs_mm": 3.53,
+      "od_mm": 27.28,
+      "id_in": 0.796,
+      "cs_in": 0.139,
+      "od_in": 1.074
+    },
+    {
+      "dash": "212",
+      "designation": "AS568-212",
+      "id_mm": 21.82,
+      "cs_mm": 3.53,
+      "od_mm": 28.88,
+      "id_in": 0.859,
+      "cs_in": 0.139,
+      "od_in": 1.137
+    },
+    {
+      "dash": "213",
+      "designation": "AS568-213",
+      "id_mm": 23.39,
+      "cs_mm": 3.53,
+      "od_mm": 30.45,
+      "id_in": 0.921,
+      "cs_in": 0.139,
+      "od_in": 1.199
+    },
+    {
+      "dash": "214",
+      "designation": "AS568-214",
+      "id_mm": 24.99,
+      "cs_mm": 3.53,
+      "od_mm": 32.05,
+      "id_in": 0.984,
+      "cs_in": 0.139,
+      "od_in": 1.262
+    },
+    {
+      "dash": "215",
+      "designation": "AS568-215",
+      "id_mm": 26.57,
+      "cs_mm": 3.53,
+      "od_mm": 33.63,
+      "id_in": 1.046,
+      "cs_in": 0.139,
+      "od_in": 1.324
+    },
+    {
+      "dash": "216",
+      "designation": "AS568-216",
+      "id_mm": 28.17,
+      "cs_mm": 3.53,
+      "od_mm": 35.23,
+      "id_in": 1.109,
+      "cs_in": 0.139,
+      "od_in": 1.387
+    },
+    {
+      "dash": "217",
+      "designation": "AS568-217",
+      "id_mm": 29.74,
+      "cs_mm": 3.53,
+      "od_mm": 36.8,
+      "id_in": 1.171,
+      "cs_in": 0.139,
+      "od_in": 1.449
+    },
+    {
+      "dash": "218",
+      "designation": "AS568-218",
+      "id_mm": 31.34,
+      "cs_mm": 3.53,
+      "od_mm": 38.4,
+      "id_in": 1.234,
+      "cs_in": 0.139,
+      "od_in": 1.512
+    },
+    {
+      "dash": "219",
+      "designation": "AS568-219",
+      "id_mm": 32.92,
+      "cs_mm": 3.53,
+      "od_mm": 39.98,
+      "id_in": 1.296,
+      "cs_in": 0.139,
+      "od_in": 1.574
+    },
+    {
+      "dash": "220",
+      "designation": "AS568-220",
+      "id_mm": 34.52,
+      "cs_mm": 3.53,
+      "od_mm": 41.58,
+      "id_in": 1.359,
+      "cs_in": 0.139,
+      "od_in": 1.637
+    },
+    {
+      "dash": "221",
+      "designation": "AS568-221",
+      "id_mm": 36.09,
+      "cs_mm": 3.53,
+      "od_mm": 43.15,
+      "id_in": 1.421,
+      "cs_in": 0.139,
+      "od_in": 1.699
+    },
+    {
+      "dash": "222",
+      "designation": "AS568-222",
+      "id_mm": 37.69,
+      "cs_mm": 3.53,
+      "od_mm": 44.75,
+      "id_in": 1.484,
+      "cs_in": 0.139,
+      "od_in": 1.762
+    },
+    {
+      "dash": "223",
+      "designation": "AS568-223",
+      "id_mm": 40.87,
+      "cs_mm": 3.53,
+      "od_mm": 47.93,
+      "id_in": 1.609,
+      "cs_in": 0.139,
+      "od_in": 1.887
+    },
+    {
+      "dash": "224",
+      "designation": "AS568-224",
+      "id_mm": 44.04,
+      "cs_mm": 3.53,
+      "od_mm": 51.1,
+      "id_in": 1.734,
+      "cs_in": 0.139,
+      "od_in": 2.012
+    },
+    {
+      "dash": "225",
+      "designation": "AS568-225",
+      "id_mm": 47.22,
+      "cs_mm": 3.53,
+      "od_mm": 54.28,
+      "id_in": 1.859,
+      "cs_in": 0.139,
+      "od_in": 2.137
+    },
+    {
+      "dash": "226",
+      "designation": "AS568-226",
+      "id_mm": 50.39,
+      "cs_mm": 3.53,
+      "od_mm": 57.45,
+      "id_in": 1.984,
+      "cs_in": 0.139,
+      "od_in": 2.262
+    },
+    {
+      "dash": "227",
+      "designation": "AS568-227",
+      "id_mm": 53.57,
+      "cs_mm": 3.53,
+      "od_mm": 60.63,
+      "id_in": 2.109,
+      "cs_in": 0.139,
+      "od_in": 2.387
+    },
+    {
+      "dash": "228",
+      "designation": "AS568-228",
+      "id_mm": 56.74,
+      "cs_mm": 3.53,
+      "od_mm": 63.8,
+      "id_in": 2.234,
+      "cs_in": 0.139,
+      "od_in": 2.512
+    },
+    {
+      "dash": "229",
+      "designation": "AS568-229",
+      "id_mm": 59.92,
+      "cs_mm": 3.53,
+      "od_mm": 66.98,
+      "id_in": 2.359,
+      "cs_in": 0.139,
+      "od_in": 2.637
+    },
+    {
+      "dash": "230",
+      "designation": "AS568-230",
+      "id_mm": 63.09,
+      "cs_mm": 3.53,
+      "od_mm": 70.15,
+      "id_in": 2.484,
+      "cs_in": 0.139,
+      "od_in": 2.762
+    },
+    {
+      "dash": "231",
+      "designation": "AS568-231",
+      "id_mm": 66.27,
+      "cs_mm": 3.53,
+      "od_mm": 73.33,
+      "id_in": 2.609,
+      "cs_in": 0.139,
+      "od_in": 2.887
+    },
+    {
+      "dash": "232",
+      "designation": "AS568-232",
+      "id_mm": 69.44,
+      "cs_mm": 3.53,
+      "od_mm": 76.5,
+      "id_in": 2.734,
+      "cs_in": 0.139,
+      "od_in": 3.012
+    },
+    {
+      "dash": "233",
+      "designation": "AS568-233",
+      "id_mm": 72.62,
+      "cs_mm": 3.53,
+      "od_mm": 79.68,
+      "id_in": 2.859,
+      "cs_in": 0.139,
+      "od_in": 3.137
+    },
+    {
+      "dash": "234",
+      "designation": "AS568-234",
+      "id_mm": 75.79,
+      "cs_mm": 3.53,
+      "od_mm": 82.85,
+      "id_in": 2.984,
+      "cs_in": 0.139,
+      "od_in": 3.262
+    },
+    {
+      "dash": "235",
+      "designation": "AS568-235",
+      "id_mm": 78.97,
+      "cs_mm": 3.53,
+      "od_mm": 86.03,
+      "id_in": 3.109,
+      "cs_in": 0.139,
+      "od_in": 3.387
+    },
+    {
+      "dash": "236",
+      "designation": "AS568-236",
+      "id_mm": 82.14,
+      "cs_mm": 3.53,
+      "od_mm": 89.2,
+      "id_in": 3.234,
+      "cs_in": 0.139,
+      "od_in": 3.512
+    },
+    {
+      "dash": "237",
+      "designation": "AS568-237",
+      "id_mm": 85.32,
+      "cs_mm": 3.53,
+      "od_mm": 92.38,
+      "id_in": 3.359,
+      "cs_in": 0.139,
+      "od_in": 3.637
+    },
+    {
+      "dash": "238",
+      "designation": "AS568-238",
+      "id_mm": 88.49,
+      "cs_mm": 3.53,
+      "od_mm": 95.55,
+      "id_in": 3.484,
+      "cs_in": 0.139,
+      "od_in": 3.762
+    },
+    {
+      "dash": "239",
+      "designation": "AS568-239",
+      "id_mm": 91.67,
+      "cs_mm": 3.53,
+      "od_mm": 98.73,
+      "id_in": 3.609,
+      "cs_in": 0.139,
+      "od_in": 3.887
+    },
+    {
+      "dash": "240",
+      "designation": "AS568-240",
+      "id_mm": 94.84,
+      "cs_mm": 3.53,
+      "od_mm": 101.9,
+      "id_in": 3.734,
+      "cs_in": 0.139,
+      "od_in": 4.012
+    },
+    {
+      "dash": "241",
+      "designation": "AS568-241",
+      "id_mm": 98.02,
+      "cs_mm": 3.53,
+      "od_mm": 105.08,
+      "id_in": 3.859,
+      "cs_in": 0.139,
+      "od_in": 4.137
+    },
+    {
+      "dash": "242",
+      "designation": "AS568-242",
+      "id_mm": 101.19,
+      "cs_mm": 3.53,
+      "od_mm": 108.25,
+      "id_in": 3.984,
+      "cs_in": 0.139,
+      "od_in": 4.262
+    },
+    {
+      "dash": "243",
+      "designation": "AS568-243",
+      "id_mm": 104.37,
+      "cs_mm": 3.53,
+      "od_mm": 111.43,
+      "id_in": 4.109,
+      "cs_in": 0.139,
+      "od_in": 4.387
+    },
+    {
+      "dash": "244",
+      "designation": "AS568-244",
+      "id_mm": 107.54,
+      "cs_mm": 3.53,
+      "od_mm": 114.6,
+      "id_in": 4.234,
+      "cs_in": 0.139,
+      "od_in": 4.512
+    },
+    {
+      "dash": "245",
+      "designation": "AS568-245",
+      "id_mm": 110.72,
+      "cs_mm": 3.53,
+      "od_mm": 117.78,
+      "id_in": 4.359,
+      "cs_in": 0.139,
+      "od_in": 4.637
+    },
+    {
+      "dash": "246",
+      "designation": "AS568-246",
+      "id_mm": 113.89,
+      "cs_mm": 3.53,
+      "od_mm": 120.95,
+      "id_in": 4.484,
+      "cs_in": 0.139,
+      "od_in": 4.762
+    },
+    {
+      "dash": "247",
+      "designation": "AS568-247",
+      "id_mm": 117.07,
+      "cs_mm": 3.53,
+      "od_mm": 124.13,
+      "id_in": 4.609,
+      "cs_in": 0.139,
+      "od_in": 4.887
+    },
+    {
+      "dash": "248",
+      "designation": "AS568-248",
+      "id_mm": 120.24,
+      "cs_mm": 3.53,
+      "od_mm": 127.3,
+      "id_in": 4.734,
+      "cs_in": 0.139,
+      "od_in": 5.012
+    },
+    {
+      "dash": "249",
+      "designation": "AS568-249",
+      "id_mm": 123.42,
+      "cs_mm": 3.53,
+      "od_mm": 130.48,
+      "id_in": 4.859,
+      "cs_in": 0.139,
+      "od_in": 5.137
+    },
+    {
+      "dash": "250",
+      "designation": "AS568-250",
+      "id_mm": 126.59,
+      "cs_mm": 3.53,
+      "od_mm": 133.65,
+      "id_in": 4.984,
+      "cs_in": 0.139,
+      "od_in": 5.262
+    },
+    {
+      "dash": "251",
+      "designation": "AS568-251",
+      "id_mm": 129.77,
+      "cs_mm": 3.53,
+      "od_mm": 136.83,
+      "id_in": 5.109,
+      "cs_in": 0.139,
+      "od_in": 5.387
+    },
+    {
+      "dash": "252",
+      "designation": "AS568-252",
+      "id_mm": 132.94,
+      "cs_mm": 3.53,
+      "od_mm": 140.0,
+      "id_in": 5.234,
+      "cs_in": 0.139,
+      "od_in": 5.512
+    },
+    {
+      "dash": "253",
+      "designation": "AS568-253",
+      "id_mm": 136.12,
+      "cs_mm": 3.53,
+      "od_mm": 143.18,
+      "id_in": 5.359,
+      "cs_in": 0.139,
+      "od_in": 5.637
+    },
+    {
+      "dash": "254",
+      "designation": "AS568-254",
+      "id_mm": 139.29,
+      "cs_mm": 3.53,
+      "od_mm": 146.35,
+      "id_in": 5.484,
+      "cs_in": 0.139,
+      "od_in": 5.762
+    },
+    {
+      "dash": "255",
+      "designation": "AS568-255",
+      "id_mm": 142.47,
+      "cs_mm": 3.53,
+      "od_mm": 149.53,
+      "id_in": 5.609,
+      "cs_in": 0.139,
+      "od_in": 5.887
+    },
+    {
+      "dash": "256",
+      "designation": "AS568-256",
+      "id_mm": 145.64,
+      "cs_mm": 3.53,
+      "od_mm": 152.7,
+      "id_in": 5.734,
+      "cs_in": 0.139,
+      "od_in": 6.012
+    },
+    {
+      "dash": "257",
+      "designation": "AS568-257",
+      "id_mm": 148.82,
+      "cs_mm": 3.53,
+      "od_mm": 155.88,
+      "id_in": 5.859,
+      "cs_in": 0.139,
+      "od_in": 6.137
+    },
+    {
+      "dash": "258",
+      "designation": "AS568-258",
+      "id_mm": 151.99,
+      "cs_mm": 3.53,
+      "od_mm": 159.05,
+      "id_in": 5.984,
+      "cs_in": 0.139,
+      "od_in": 6.262
+    },
+    {
+      "dash": "259",
+      "designation": "AS568-259",
+      "id_mm": 158.34,
+      "cs_mm": 3.53,
+      "od_mm": 165.4,
+      "id_in": 6.234,
+      "cs_in": 0.139,
+      "od_in": 6.512
+    },
+    {
+      "dash": "260",
+      "designation": "AS568-260",
+      "id_mm": 164.69,
+      "cs_mm": 3.53,
+      "od_mm": 171.75,
+      "id_in": 6.484,
+      "cs_in": 0.139,
+      "od_in": 6.762
+    },
+    {
+      "dash": "261",
+      "designation": "AS568-261",
+      "id_mm": 171.04,
+      "cs_mm": 3.53,
+      "od_mm": 178.1,
+      "id_in": 6.734,
+      "cs_in": 0.139,
+      "od_in": 7.012
+    },
+    {
+      "dash": "262",
+      "designation": "AS568-262",
+      "id_mm": 177.39,
+      "cs_mm": 3.53,
+      "od_mm": 184.45,
+      "id_in": 6.984,
+      "cs_in": 0.139,
+      "od_in": 7.262
+    },
+    {
+      "dash": "263",
+      "designation": "AS568-263",
+      "id_mm": 183.74,
+      "cs_mm": 3.53,
+      "od_mm": 190.8,
+      "id_in": 7.234,
+      "cs_in": 0.139,
+      "od_in": 7.512
+    },
+    {
+      "dash": "264",
+      "designation": "AS568-264",
+      "id_mm": 190.09,
+      "cs_mm": 3.53,
+      "od_mm": 197.15,
+      "id_in": 7.484,
+      "cs_in": 0.139,
+      "od_in": 7.762
+    },
+    {
+      "dash": "265",
+      "designation": "AS568-265",
+      "id_mm": 196.44,
+      "cs_mm": 3.53,
+      "od_mm": 203.5,
+      "id_in": 7.734,
+      "cs_in": 0.139,
+      "od_in": 8.012
+    },
+    {
+      "dash": "266",
+      "designation": "AS568-266",
+      "id_mm": 202.79,
+      "cs_mm": 3.53,
+      "od_mm": 209.85,
+      "id_in": 7.984,
+      "cs_in": 0.139,
+      "od_in": 8.262
+    },
+    {
+      "dash": "267",
+      "designation": "AS568-267",
+      "id_mm": 209.14,
+      "cs_mm": 3.53,
+      "od_mm": 216.2,
+      "id_in": 8.234,
+      "cs_in": 0.139,
+      "od_in": 8.512
+    },
+    {
+      "dash": "268",
+      "designation": "AS568-268",
+      "id_mm": 215.49,
+      "cs_mm": 3.53,
+      "od_mm": 222.55,
+      "id_in": 8.484,
+      "cs_in": 0.139,
+      "od_in": 8.762
+    },
+    {
+      "dash": "269",
+      "designation": "AS568-269",
+      "id_mm": 221.84,
+      "cs_mm": 3.53,
+      "od_mm": 228.9,
+      "id_in": 8.734,
+      "cs_in": 0.139,
+      "od_in": 9.012
+    },
+    {
+      "dash": "270",
+      "designation": "AS568-270",
+      "id_mm": 228.19,
+      "cs_mm": 3.53,
+      "od_mm": 235.25,
+      "id_in": 8.984,
+      "cs_in": 0.139,
+      "od_in": 9.262
+    },
+    {
+      "dash": "271",
+      "designation": "AS568-271",
+      "id_mm": 234.54,
+      "cs_mm": 3.53,
+      "od_mm": 241.6,
+      "id_in": 9.234,
+      "cs_in": 0.139,
+      "od_in": 9.512
+    },
+    {
+      "dash": "272",
+      "designation": "AS568-272",
+      "id_mm": 240.89,
+      "cs_mm": 3.53,
+      "od_mm": 247.95,
+      "id_in": 9.484,
+      "cs_in": 0.139,
+      "od_in": 9.762
+    },
+    {
+      "dash": "273",
+      "designation": "AS568-273",
+      "id_mm": 247.24,
+      "cs_mm": 3.53,
+      "od_mm": 254.3,
+      "id_in": 9.734,
+      "cs_in": 0.139,
+      "od_in": 10.012
+    },
+    {
+      "dash": "274",
+      "designation": "AS568-274",
+      "id_mm": 253.59,
+      "cs_mm": 3.53,
+      "od_mm": 260.65,
+      "id_in": 9.984,
+      "cs_in": 0.139,
+      "od_in": 10.262
+    },
+    {
+      "dash": "275",
+      "designation": "AS568-275",
+      "id_mm": 266.29,
+      "cs_mm": 3.53,
+      "od_mm": 273.35,
+      "id_in": 10.484,
+      "cs_in": 0.139,
+      "od_in": 10.762
+    },
+    {
+      "dash": "276",
+      "designation": "AS568-276",
+      "id_mm": 278.99,
+      "cs_mm": 3.53,
+      "od_mm": 286.05,
+      "id_in": 10.984,
+      "cs_in": 0.139,
+      "od_in": 11.262
+    },
+    {
+      "dash": "277",
+      "designation": "AS568-277",
+      "id_mm": 291.69,
+      "cs_mm": 3.53,
+      "od_mm": 298.75,
+      "id_in": 11.484,
+      "cs_in": 0.139,
+      "od_in": 11.762
+    },
+    {
+      "dash": "278",
+      "designation": "AS568-278",
+      "id_mm": 304.39,
+      "cs_mm": 3.53,
+      "od_mm": 311.45,
+      "id_in": 11.984,
+      "cs_in": 0.139,
+      "od_in": 12.262
+    },
+    {
+      "dash": "279",
+      "designation": "AS568-279",
+      "id_mm": 329.79,
+      "cs_mm": 3.53,
+      "od_mm": 336.85,
+      "id_in": 12.984,
+      "cs_in": 0.139,
+      "od_in": 13.262
+    },
+    {
+      "dash": "280",
+      "designation": "AS568-280",
+      "id_mm": 355.19,
+      "cs_mm": 3.53,
+      "od_mm": 362.25,
+      "id_in": 13.984,
+      "cs_in": 0.139,
+      "od_in": 14.262
+    },
+    {
+      "dash": "281",
+      "designation": "AS568-281",
+      "id_mm": 380.59,
+      "cs_mm": 3.53,
+      "od_mm": 387.65,
+      "id_in": 14.984,
+      "cs_in": 0.139,
+      "od_in": 15.262
+    },
+    {
+      "dash": "282",
+      "designation": "AS568-282",
+      "id_mm": 405.26,
+      "cs_mm": 3.53,
+      "od_mm": 412.32,
+      "id_in": 15.955,
+      "cs_in": 0.139,
+      "od_in": 16.233
+    },
+    {
+      "dash": "283",
+      "designation": "AS568-283",
+      "id_mm": 430.66,
+      "cs_mm": 3.53,
+      "od_mm": 437.72,
+      "id_in": 16.955,
+      "cs_in": 0.139,
+      "od_in": 17.233
+    },
+    {
+      "dash": "284",
+      "designation": "AS568-284",
+      "id_mm": 456.06,
+      "cs_mm": 3.53,
+      "od_mm": 463.12,
+      "id_in": 17.955,
+      "cs_in": 0.139,
+      "od_in": 18.233
+    },
+    {
+      "dash": "309",
+      "designation": "AS568-309",
+      "id_mm": 10.46,
+      "cs_mm": 5.33,
+      "od_mm": 21.12,
+      "id_in": 0.412,
+      "cs_in": 0.21,
+      "od_in": 0.832
+    },
+    {
+      "dash": "310",
+      "designation": "AS568-310",
+      "id_mm": 12.06,
+      "cs_mm": 5.33,
+      "od_mm": 22.72,
+      "id_in": 0.475,
+      "cs_in": 0.21,
+      "od_in": 0.895
+    },
+    {
+      "dash": "311",
+      "designation": "AS568-311",
+      "id_mm": 13.64,
+      "cs_mm": 5.33,
+      "od_mm": 24.3,
+      "id_in": 0.537,
+      "cs_in": 0.21,
+      "od_in": 0.957
+    },
+    {
+      "dash": "312",
+      "designation": "AS568-312",
+      "id_mm": 15.24,
+      "cs_mm": 5.33,
+      "od_mm": 25.9,
+      "id_in": 0.6,
+      "cs_in": 0.21,
+      "od_in": 1.02
+    },
+    {
+      "dash": "313",
+      "designation": "AS568-313",
+      "id_mm": 16.81,
+      "cs_mm": 5.33,
+      "od_mm": 27.47,
+      "id_in": 0.662,
+      "cs_in": 0.21,
+      "od_in": 1.082
+    },
+    {
+      "dash": "314",
+      "designation": "AS568-314",
+      "id_mm": 18.41,
+      "cs_mm": 5.33,
+      "od_mm": 29.07,
+      "id_in": 0.725,
+      "cs_in": 0.21,
+      "od_in": 1.145
+    },
+    {
+      "dash": "315",
+      "designation": "AS568-315",
+      "id_mm": 19.99,
+      "cs_mm": 5.33,
+      "od_mm": 30.65,
+      "id_in": 0.787,
+      "cs_in": 0.21,
+      "od_in": 1.207
+    },
+    {
+      "dash": "316",
+      "designation": "AS568-316",
+      "id_mm": 21.59,
+      "cs_mm": 5.33,
+      "od_mm": 32.25,
+      "id_in": 0.85,
+      "cs_in": 0.21,
+      "od_in": 1.27
+    },
+    {
+      "dash": "317",
+      "designation": "AS568-317",
+      "id_mm": 23.16,
+      "cs_mm": 5.33,
+      "od_mm": 33.82,
+      "id_in": 0.912,
+      "cs_in": 0.21,
+      "od_in": 1.332
+    },
+    {
+      "dash": "318",
+      "designation": "AS568-318",
+      "id_mm": 24.76,
+      "cs_mm": 5.33,
+      "od_mm": 35.42,
+      "id_in": 0.975,
+      "cs_in": 0.21,
+      "od_in": 1.395
+    },
+    {
+      "dash": "319",
+      "designation": "AS568-319",
+      "id_mm": 26.34,
+      "cs_mm": 5.33,
+      "od_mm": 37.0,
+      "id_in": 1.037,
+      "cs_in": 0.21,
+      "od_in": 1.457
+    },
+    {
+      "dash": "320",
+      "designation": "AS568-320",
+      "id_mm": 27.94,
+      "cs_mm": 5.33,
+      "od_mm": 38.6,
+      "id_in": 1.1,
+      "cs_in": 0.21,
+      "od_in": 1.52
+    },
+    {
+      "dash": "321",
+      "designation": "AS568-321",
+      "id_mm": 29.51,
+      "cs_mm": 5.33,
+      "od_mm": 40.17,
+      "id_in": 1.162,
+      "cs_in": 0.21,
+      "od_in": 1.582
+    },
+    {
+      "dash": "322",
+      "designation": "AS568-322",
+      "id_mm": 31.12,
+      "cs_mm": 5.33,
+      "od_mm": 41.78,
+      "id_in": 1.225,
+      "cs_in": 0.21,
+      "od_in": 1.645
+    },
+    {
+      "dash": "323",
+      "designation": "AS568-323",
+      "id_mm": 32.69,
+      "cs_mm": 5.33,
+      "od_mm": 43.35,
+      "id_in": 1.287,
+      "cs_in": 0.21,
+      "od_in": 1.707
+    },
+    {
+      "dash": "324",
+      "designation": "AS568-324",
+      "id_mm": 34.29,
+      "cs_mm": 5.33,
+      "od_mm": 44.95,
+      "id_in": 1.35,
+      "cs_in": 0.21,
+      "od_in": 1.77
+    },
+    {
+      "dash": "325",
+      "designation": "AS568-325",
+      "id_mm": 37.47,
+      "cs_mm": 5.33,
+      "od_mm": 48.13,
+      "id_in": 1.475,
+      "cs_in": 0.21,
+      "od_in": 1.895
+    },
+    {
+      "dash": "326",
+      "designation": "AS568-326",
+      "id_mm": 40.64,
+      "cs_mm": 5.33,
+      "od_mm": 51.3,
+      "id_in": 1.6,
+      "cs_in": 0.21,
+      "od_in": 2.02
+    },
+    {
+      "dash": "327",
+      "designation": "AS568-327",
+      "id_mm": 43.81,
+      "cs_mm": 5.33,
+      "od_mm": 54.47,
+      "id_in": 1.725,
+      "cs_in": 0.21,
+      "od_in": 2.145
+    },
+    {
+      "dash": "328",
+      "designation": "AS568-328",
+      "id_mm": 46.99,
+      "cs_mm": 5.33,
+      "od_mm": 57.65,
+      "id_in": 1.85,
+      "cs_in": 0.21,
+      "od_in": 2.27
+    },
+    {
+      "dash": "329",
+      "designation": "AS568-329",
+      "id_mm": 50.16,
+      "cs_mm": 5.33,
+      "od_mm": 60.82,
+      "id_in": 1.975,
+      "cs_in": 0.21,
+      "od_in": 2.395
+    },
+    {
+      "dash": "330",
+      "designation": "AS568-330",
+      "id_mm": 53.34,
+      "cs_mm": 5.33,
+      "od_mm": 64.0,
+      "id_in": 2.1,
+      "cs_in": 0.21,
+      "od_in": 2.52
+    },
+    {
+      "dash": "331",
+      "designation": "AS568-331",
+      "id_mm": 56.52,
+      "cs_mm": 5.33,
+      "od_mm": 67.18,
+      "id_in": 2.225,
+      "cs_in": 0.21,
+      "od_in": 2.645
+    },
+    {
+      "dash": "332",
+      "designation": "AS568-332",
+      "id_mm": 59.69,
+      "cs_mm": 5.33,
+      "od_mm": 70.35,
+      "id_in": 2.35,
+      "cs_in": 0.21,
+      "od_in": 2.77
+    },
+    {
+      "dash": "333",
+      "designation": "AS568-333",
+      "id_mm": 62.87,
+      "cs_mm": 5.33,
+      "od_mm": 73.53,
+      "id_in": 2.475,
+      "cs_in": 0.21,
+      "od_in": 2.895
+    },
+    {
+      "dash": "334",
+      "designation": "AS568-334",
+      "id_mm": 66.04,
+      "cs_mm": 5.33,
+      "od_mm": 76.7,
+      "id_in": 2.6,
+      "cs_in": 0.21,
+      "od_in": 3.02
+    },
+    {
+      "dash": "335",
+      "designation": "AS568-335",
+      "id_mm": 69.22,
+      "cs_mm": 5.33,
+      "od_mm": 79.88,
+      "id_in": 2.725,
+      "cs_in": 0.21,
+      "od_in": 3.145
+    },
+    {
+      "dash": "336",
+      "designation": "AS568-336",
+      "id_mm": 72.39,
+      "cs_mm": 5.33,
+      "od_mm": 83.05,
+      "id_in": 2.85,
+      "cs_in": 0.21,
+      "od_in": 3.27
+    },
+    {
+      "dash": "337",
+      "designation": "AS568-337",
+      "id_mm": 75.56,
+      "cs_mm": 5.33,
+      "od_mm": 86.22,
+      "id_in": 2.975,
+      "cs_in": 0.21,
+      "od_in": 3.395
+    },
+    {
+      "dash": "338",
+      "designation": "AS568-338",
+      "id_mm": 78.74,
+      "cs_mm": 5.33,
+      "od_mm": 89.4,
+      "id_in": 3.1,
+      "cs_in": 0.21,
+      "od_in": 3.52
+    },
+    {
+      "dash": "339",
+      "designation": "AS568-339",
+      "id_mm": 81.91,
+      "cs_mm": 5.33,
+      "od_mm": 92.57,
+      "id_in": 3.225,
+      "cs_in": 0.21,
+      "od_in": 3.645
+    },
+    {
+      "dash": "340",
+      "designation": "AS568-340",
+      "id_mm": 85.09,
+      "cs_mm": 5.33,
+      "od_mm": 95.75,
+      "id_in": 3.35,
+      "cs_in": 0.21,
+      "od_in": 3.77
+    },
+    {
+      "dash": "341",
+      "designation": "AS568-341",
+      "id_mm": 88.27,
+      "cs_mm": 5.33,
+      "od_mm": 98.93,
+      "id_in": 3.475,
+      "cs_in": 0.21,
+      "od_in": 3.895
+    },
+    {
+      "dash": "342",
+      "designation": "AS568-342",
+      "id_mm": 91.44,
+      "cs_mm": 5.33,
+      "od_mm": 102.1,
+      "id_in": 3.6,
+      "cs_in": 0.21,
+      "od_in": 4.02
+    },
+    {
+      "dash": "343",
+      "designation": "AS568-343",
+      "id_mm": 94.61,
+      "cs_mm": 5.33,
+      "od_mm": 105.27,
+      "id_in": 3.725,
+      "cs_in": 0.21,
+      "od_in": 4.145
+    },
+    {
+      "dash": "344",
+      "designation": "AS568-344",
+      "id_mm": 97.79,
+      "cs_mm": 5.33,
+      "od_mm": 108.45,
+      "id_in": 3.85,
+      "cs_in": 0.21,
+      "od_in": 4.27
+    },
+    {
+      "dash": "345",
+      "designation": "AS568-345",
+      "id_mm": 100.97,
+      "cs_mm": 5.33,
+      "od_mm": 111.63,
+      "id_in": 3.975,
+      "cs_in": 0.21,
+      "od_in": 4.395
+    },
+    {
+      "dash": "346",
+      "designation": "AS568-346",
+      "id_mm": 104.14,
+      "cs_mm": 5.33,
+      "od_mm": 114.8,
+      "id_in": 4.1,
+      "cs_in": 0.21,
+      "od_in": 4.52
+    },
+    {
+      "dash": "347",
+      "designation": "AS568-347",
+      "id_mm": 107.31,
+      "cs_mm": 5.33,
+      "od_mm": 117.97,
+      "id_in": 4.225,
+      "cs_in": 0.21,
+      "od_in": 4.645
+    },
+    {
+      "dash": "348",
+      "designation": "AS568-348",
+      "id_mm": 110.49,
+      "cs_mm": 5.33,
+      "od_mm": 121.15,
+      "id_in": 4.35,
+      "cs_in": 0.21,
+      "od_in": 4.77
+    },
+    {
+      "dash": "349",
+      "designation": "AS568-349",
+      "id_mm": 113.66,
+      "cs_mm": 5.33,
+      "od_mm": 124.32,
+      "id_in": 4.475,
+      "cs_in": 0.21,
+      "od_in": 4.895
+    },
+    {
+      "dash": "350",
+      "designation": "AS568-350",
+      "id_mm": 116.84,
+      "cs_mm": 5.33,
+      "od_mm": 127.5,
+      "id_in": 4.6,
+      "cs_in": 0.21,
+      "od_in": 5.02
+    },
+    {
+      "dash": "351",
+      "designation": "AS568-351",
+      "id_mm": 120.01,
+      "cs_mm": 5.33,
+      "od_mm": 130.67,
+      "id_in": 4.725,
+      "cs_in": 0.21,
+      "od_in": 5.145
+    },
+    {
+      "dash": "352",
+      "designation": "AS568-352",
+      "id_mm": 123.19,
+      "cs_mm": 5.33,
+      "od_mm": 133.85,
+      "id_in": 4.85,
+      "cs_in": 0.21,
+      "od_in": 5.27
+    },
+    {
+      "dash": "353",
+      "designation": "AS568-353",
+      "id_mm": 126.36,
+      "cs_mm": 5.33,
+      "od_mm": 137.02,
+      "id_in": 4.975,
+      "cs_in": 0.21,
+      "od_in": 5.395
+    },
+    {
+      "dash": "354",
+      "designation": "AS568-354",
+      "id_mm": 129.54,
+      "cs_mm": 5.33,
+      "od_mm": 140.2,
+      "id_in": 5.1,
+      "cs_in": 0.21,
+      "od_in": 5.52
+    },
+    {
+      "dash": "355",
+      "designation": "AS568-355",
+      "id_mm": 132.71,
+      "cs_mm": 5.33,
+      "od_mm": 143.37,
+      "id_in": 5.225,
+      "cs_in": 0.21,
+      "od_in": 5.645
+    },
+    {
+      "dash": "356",
+      "designation": "AS568-356",
+      "id_mm": 135.89,
+      "cs_mm": 5.33,
+      "od_mm": 146.55,
+      "id_in": 5.35,
+      "cs_in": 0.21,
+      "od_in": 5.77
+    },
+    {
+      "dash": "357",
+      "designation": "AS568-357",
+      "id_mm": 139.06,
+      "cs_mm": 5.33,
+      "od_mm": 149.72,
+      "id_in": 5.475,
+      "cs_in": 0.21,
+      "od_in": 5.895
+    },
+    {
+      "dash": "358",
+      "designation": "AS568-358",
+      "id_mm": 142.24,
+      "cs_mm": 5.33,
+      "od_mm": 152.9,
+      "id_in": 5.6,
+      "cs_in": 0.21,
+      "od_in": 6.02
+    },
+    {
+      "dash": "359",
+      "designation": "AS568-359",
+      "id_mm": 145.41,
+      "cs_mm": 5.33,
+      "od_mm": 156.07,
+      "id_in": 5.725,
+      "cs_in": 0.21,
+      "od_in": 6.145
+    },
+    {
+      "dash": "360",
+      "designation": "AS568-360",
+      "id_mm": 148.59,
+      "cs_mm": 5.33,
+      "od_mm": 159.25,
+      "id_in": 5.85,
+      "cs_in": 0.21,
+      "od_in": 6.27
+    },
+    {
+      "dash": "361",
+      "designation": "AS568-361",
+      "id_mm": 151.76,
+      "cs_mm": 5.33,
+      "od_mm": 162.42,
+      "id_in": 5.975,
+      "cs_in": 0.21,
+      "od_in": 6.395
+    },
+    {
+      "dash": "362",
+      "designation": "AS568-362",
+      "id_mm": 158.11,
+      "cs_mm": 5.33,
+      "od_mm": 168.77,
+      "id_in": 6.225,
+      "cs_in": 0.21,
+      "od_in": 6.645
+    },
+    {
+      "dash": "363",
+      "designation": "AS568-363",
+      "id_mm": 164.46,
+      "cs_mm": 5.33,
+      "od_mm": 175.12,
+      "id_in": 6.475,
+      "cs_in": 0.21,
+      "od_in": 6.895
+    },
+    {
+      "dash": "364",
+      "designation": "AS568-364",
+      "id_mm": 170.81,
+      "cs_mm": 5.33,
+      "od_mm": 181.47,
+      "id_in": 6.725,
+      "cs_in": 0.21,
+      "od_in": 7.145
+    },
+    {
+      "dash": "365",
+      "designation": "AS568-365",
+      "id_mm": 177.16,
+      "cs_mm": 5.33,
+      "od_mm": 187.82,
+      "id_in": 6.975,
+      "cs_in": 0.21,
+      "od_in": 7.395
+    },
+    {
+      "dash": "366",
+      "designation": "AS568-366",
+      "id_mm": 183.51,
+      "cs_mm": 5.33,
+      "od_mm": 194.17,
+      "id_in": 7.225,
+      "cs_in": 0.21,
+      "od_in": 7.645
+    },
+    {
+      "dash": "367",
+      "designation": "AS568-367",
+      "id_mm": 189.86,
+      "cs_mm": 5.33,
+      "od_mm": 200.52,
+      "id_in": 7.475,
+      "cs_in": 0.21,
+      "od_in": 7.895
+    },
+    {
+      "dash": "368",
+      "designation": "AS568-368",
+      "id_mm": 196.21,
+      "cs_mm": 5.33,
+      "od_mm": 206.87,
+      "id_in": 7.725,
+      "cs_in": 0.21,
+      "od_in": 8.145
+    },
+    {
+      "dash": "369",
+      "designation": "AS568-369",
+      "id_mm": 202.56,
+      "cs_mm": 5.33,
+      "od_mm": 213.22,
+      "id_in": 7.975,
+      "cs_in": 0.21,
+      "od_in": 8.395
+    },
+    {
+      "dash": "370",
+      "designation": "AS568-370",
+      "id_mm": 208.91,
+      "cs_mm": 5.33,
+      "od_mm": 219.57,
+      "id_in": 8.225,
+      "cs_in": 0.21,
+      "od_in": 8.645
+    },
+    {
+      "dash": "371",
+      "designation": "AS568-371",
+      "id_mm": 215.26,
+      "cs_mm": 5.33,
+      "od_mm": 225.92,
+      "id_in": 8.475,
+      "cs_in": 0.21,
+      "od_in": 8.895
+    },
+    {
+      "dash": "372",
+      "designation": "AS568-372",
+      "id_mm": 221.61,
+      "cs_mm": 5.33,
+      "od_mm": 232.27,
+      "id_in": 8.725,
+      "cs_in": 0.21,
+      "od_in": 9.145
+    },
+    {
+      "dash": "373",
+      "designation": "AS568-373",
+      "id_mm": 227.96,
+      "cs_mm": 5.33,
+      "od_mm": 238.62,
+      "id_in": 8.975,
+      "cs_in": 0.21,
+      "od_in": 9.395
+    },
+    {
+      "dash": "374",
+      "designation": "AS568-374",
+      "id_mm": 234.31,
+      "cs_mm": 5.33,
+      "od_mm": 244.97,
+      "id_in": 9.225,
+      "cs_in": 0.21,
+      "od_in": 9.645
+    },
+    {
+      "dash": "375",
+      "designation": "AS568-375",
+      "id_mm": 240.66,
+      "cs_mm": 5.33,
+      "od_mm": 251.32,
+      "id_in": 9.475,
+      "cs_in": 0.21,
+      "od_in": 9.895
+    },
+    {
+      "dash": "376",
+      "designation": "AS568-376",
+      "id_mm": 247.01,
+      "cs_mm": 5.33,
+      "od_mm": 257.67,
+      "id_in": 9.725,
+      "cs_in": 0.21,
+      "od_in": 10.145
+    },
+    {
+      "dash": "377",
+      "designation": "AS568-377",
+      "id_mm": 253.36,
+      "cs_mm": 5.33,
+      "od_mm": 264.02,
+      "id_in": 9.975,
+      "cs_in": 0.21,
+      "od_in": 10.395
+    },
+    {
+      "dash": "378",
+      "designation": "AS568-378",
+      "id_mm": 266.06,
+      "cs_mm": 5.33,
+      "od_mm": 276.72,
+      "id_in": 10.475,
+      "cs_in": 0.21,
+      "od_in": 10.895
+    },
+    {
+      "dash": "379",
+      "designation": "AS568-379",
+      "id_mm": 278.76,
+      "cs_mm": 5.33,
+      "od_mm": 289.42,
+      "id_in": 10.975,
+      "cs_in": 0.21,
+      "od_in": 11.395
+    },
+    {
+      "dash": "380",
+      "designation": "AS568-380",
+      "id_mm": 291.46,
+      "cs_mm": 5.33,
+      "od_mm": 302.12,
+      "id_in": 11.475,
+      "cs_in": 0.21,
+      "od_in": 11.895
+    },
+    {
+      "dash": "381",
+      "designation": "AS568-381",
+      "id_mm": 304.16,
+      "cs_mm": 5.33,
+      "od_mm": 314.82,
+      "id_in": 11.975,
+      "cs_in": 0.21,
+      "od_in": 12.395
+    },
+    {
+      "dash": "382",
+      "designation": "AS568-382",
+      "id_mm": 329.56,
+      "cs_mm": 5.33,
+      "od_mm": 340.22,
+      "id_in": 12.975,
+      "cs_in": 0.21,
+      "od_in": 13.395
+    },
+    {
+      "dash": "383",
+      "designation": "AS568-383",
+      "id_mm": 354.96,
+      "cs_mm": 5.33,
+      "od_mm": 365.62,
+      "id_in": 13.975,
+      "cs_in": 0.21,
+      "od_in": 14.395
+    },
+    {
+      "dash": "384",
+      "designation": "AS568-384",
+      "id_mm": 380.36,
+      "cs_mm": 5.33,
+      "od_mm": 391.02,
+      "id_in": 14.975,
+      "cs_in": 0.21,
+      "od_in": 15.395
+    },
+    {
+      "dash": "385",
+      "designation": "AS568-385",
+      "id_mm": 405.26,
+      "cs_mm": 5.33,
+      "od_mm": 415.92,
+      "id_in": 15.955,
+      "cs_in": 0.21,
+      "od_in": 16.375
+    },
+    {
+      "dash": "386",
+      "designation": "AS568-386",
+      "id_mm": 430.66,
+      "cs_mm": 5.33,
+      "od_mm": 441.32,
+      "id_in": 16.955,
+      "cs_in": 0.21,
+      "od_in": 17.375
+    },
+    {
+      "dash": "387",
+      "designation": "AS568-387",
+      "id_mm": 456.06,
+      "cs_mm": 5.33,
+      "od_mm": 466.72,
+      "id_in": 17.955,
+      "cs_in": 0.21,
+      "od_in": 18.375
+    },
+    {
+      "dash": "388",
+      "designation": "AS568-388",
+      "id_mm": 481.46,
+      "cs_mm": 5.33,
+      "od_mm": 492.12,
+      "id_in": 18.955,
+      "cs_in": 0.21,
+      "od_in": 19.375
+    },
+    {
+      "dash": "389",
+      "designation": "AS568-389",
+      "id_mm": 506.86,
+      "cs_mm": 5.33,
+      "od_mm": 517.52,
+      "id_in": 19.955,
+      "cs_in": 0.21,
+      "od_in": 20.375
+    },
+    {
+      "dash": "390",
+      "designation": "AS568-390",
+      "id_mm": 532.26,
+      "cs_mm": 5.33,
+      "od_mm": 542.92,
+      "id_in": 20.955,
+      "cs_in": 0.21,
+      "od_in": 21.375
+    },
+    {
+      "dash": "391",
+      "designation": "AS568-391",
+      "id_mm": 557.66,
+      "cs_mm": 5.33,
+      "od_mm": 568.32,
+      "id_in": 21.955,
+      "cs_in": 0.21,
+      "od_in": 22.375
+    },
+    {
+      "dash": "392",
+      "designation": "AS568-392",
+      "id_mm": 582.68,
+      "cs_mm": 5.33,
+      "od_mm": 593.34,
+      "id_in": 22.94,
+      "cs_in": 0.21,
+      "od_in": 23.36
+    },
+    {
+      "dash": "393",
+      "designation": "AS568-393",
+      "id_mm": 608.08,
+      "cs_mm": 5.33,
+      "od_mm": 618.74,
+      "id_in": 23.94,
+      "cs_in": 0.21,
+      "od_in": 24.36
+    },
+    {
+      "dash": "394",
+      "designation": "AS568-394",
+      "id_mm": 633.48,
+      "cs_mm": 5.33,
+      "od_mm": 644.14,
+      "id_in": 24.94,
+      "cs_in": 0.21,
+      "od_in": 25.36
+    },
+    {
+      "dash": "395",
+      "designation": "AS568-395",
+      "id_mm": 658.88,
+      "cs_mm": 5.33,
+      "od_mm": 669.54,
+      "id_in": 25.94,
+      "cs_in": 0.21,
+      "od_in": 26.36
+    },
+    {
+      "dash": "400",
+      "designation": "AS568-400",
+      "id_mm": 34.29,
+      "cs_mm": 6.99,
+      "od_mm": 48.27,
+      "id_in": 1.35,
+      "cs_in": 0.275,
+      "od_in": 1.9
+    },
+    {
+      "dash": "401",
+      "designation": "AS568-401",
+      "id_mm": 37.47,
+      "cs_mm": 6.99,
+      "od_mm": 51.45,
+      "id_in": 1.475,
+      "cs_in": 0.275,
+      "od_in": 2.025
+    },
+    {
+      "dash": "402",
+      "designation": "AS568-402",
+      "id_mm": 40.64,
+      "cs_mm": 6.99,
+      "od_mm": 54.62,
+      "id_in": 1.6,
+      "cs_in": 0.275,
+      "od_in": 2.15
+    },
+    {
+      "dash": "403",
+      "designation": "AS568-403",
+      "id_mm": 43.81,
+      "cs_mm": 6.99,
+      "od_mm": 57.79,
+      "id_in": 1.725,
+      "cs_in": 0.275,
+      "od_in": 2.275
+    },
+    {
+      "dash": "404",
+      "designation": "AS568-404",
+      "id_mm": 46.99,
+      "cs_mm": 6.99,
+      "od_mm": 60.97,
+      "id_in": 1.85,
+      "cs_in": 0.275,
+      "od_in": 2.4
+    },
+    {
+      "dash": "405",
+      "designation": "AS568-405",
+      "id_mm": 50.16,
+      "cs_mm": 6.99,
+      "od_mm": 64.14,
+      "id_in": 1.975,
+      "cs_in": 0.275,
+      "od_in": 2.525
+    },
+    {
+      "dash": "406",
+      "designation": "AS568-406",
+      "id_mm": 53.34,
+      "cs_mm": 6.99,
+      "od_mm": 67.32,
+      "id_in": 2.1,
+      "cs_in": 0.275,
+      "od_in": 2.65
+    },
+    {
+      "dash": "407",
+      "designation": "AS568-407",
+      "id_mm": 56.52,
+      "cs_mm": 6.99,
+      "od_mm": 70.5,
+      "id_in": 2.225,
+      "cs_in": 0.275,
+      "od_in": 2.775
+    },
+    {
+      "dash": "408",
+      "designation": "AS568-408",
+      "id_mm": 59.69,
+      "cs_mm": 6.99,
+      "od_mm": 73.67,
+      "id_in": 2.35,
+      "cs_in": 0.275,
+      "od_in": 2.9
+    },
+    {
+      "dash": "409",
+      "designation": "AS568-409",
+      "id_mm": 62.87,
+      "cs_mm": 6.99,
+      "od_mm": 76.85,
+      "id_in": 2.475,
+      "cs_in": 0.275,
+      "od_in": 3.025
+    },
+    {
+      "dash": "410",
+      "designation": "AS568-410",
+      "id_mm": 66.04,
+      "cs_mm": 6.99,
+      "od_mm": 80.02,
+      "id_in": 2.6,
+      "cs_in": 0.275,
+      "od_in": 3.15
+    },
+    {
+      "dash": "411",
+      "designation": "AS568-411",
+      "id_mm": 69.22,
+      "cs_mm": 6.99,
+      "od_mm": 83.2,
+      "id_in": 2.725,
+      "cs_in": 0.275,
+      "od_in": 3.275
+    },
+    {
+      "dash": "412",
+      "designation": "AS568-412",
+      "id_mm": 72.39,
+      "cs_mm": 6.99,
+      "od_mm": 86.37,
+      "id_in": 2.85,
+      "cs_in": 0.275,
+      "od_in": 3.4
+    },
+    {
+      "dash": "413",
+      "designation": "AS568-413",
+      "id_mm": 75.56,
+      "cs_mm": 6.99,
+      "od_mm": 89.54,
+      "id_in": 2.975,
+      "cs_in": 0.275,
+      "od_in": 3.525
+    },
+    {
+      "dash": "414",
+      "designation": "AS568-414",
+      "id_mm": 78.74,
+      "cs_mm": 6.99,
+      "od_mm": 92.72,
+      "id_in": 3.1,
+      "cs_in": 0.275,
+      "od_in": 3.65
+    },
+    {
+      "dash": "415",
+      "designation": "AS568-415",
+      "id_mm": 81.91,
+      "cs_mm": 6.99,
+      "od_mm": 95.89,
+      "id_in": 3.225,
+      "cs_in": 0.275,
+      "od_in": 3.775
+    },
+    {
+      "dash": "416",
+      "designation": "AS568-416",
+      "id_mm": 85.09,
+      "cs_mm": 6.99,
+      "od_mm": 99.07,
+      "id_in": 3.35,
+      "cs_in": 0.275,
+      "od_in": 3.9
+    },
+    {
+      "dash": "417",
+      "designation": "AS568-417",
+      "id_mm": 88.27,
+      "cs_mm": 6.99,
+      "od_mm": 102.25,
+      "id_in": 3.475,
+      "cs_in": 0.275,
+      "od_in": 4.025
+    },
+    {
+      "dash": "418",
+      "designation": "AS568-418",
+      "id_mm": 91.44,
+      "cs_mm": 6.99,
+      "od_mm": 105.42,
+      "id_in": 3.6,
+      "cs_in": 0.275,
+      "od_in": 4.15
+    },
+    {
+      "dash": "419",
+      "designation": "AS568-419",
+      "id_mm": 94.61,
+      "cs_mm": 6.99,
+      "od_mm": 108.59,
+      "id_in": 3.725,
+      "cs_in": 0.275,
+      "od_in": 4.275
+    },
+    {
+      "dash": "420",
+      "designation": "AS568-420",
+      "id_mm": 97.79,
+      "cs_mm": 6.99,
+      "od_mm": 111.77,
+      "id_in": 3.85,
+      "cs_in": 0.275,
+      "od_in": 4.4
+    },
+    {
+      "dash": "421",
+      "designation": "AS568-421",
+      "id_mm": 100.97,
+      "cs_mm": 6.99,
+      "od_mm": 114.95,
+      "id_in": 3.975,
+      "cs_in": 0.275,
+      "od_in": 4.525
+    },
+    {
+      "dash": "422",
+      "designation": "AS568-422",
+      "id_mm": 104.14,
+      "cs_mm": 6.99,
+      "od_mm": 118.12,
+      "id_in": 4.1,
+      "cs_in": 0.275,
+      "od_in": 4.65
+    },
+    {
+      "dash": "423",
+      "designation": "AS568-423",
+      "id_mm": 107.31,
+      "cs_mm": 6.99,
+      "od_mm": 121.29,
+      "id_in": 4.225,
+      "cs_in": 0.275,
+      "od_in": 4.775
+    },
+    {
+      "dash": "424",
+      "designation": "AS568-424",
+      "id_mm": 110.49,
+      "cs_mm": 6.99,
+      "od_mm": 124.47,
+      "id_in": 4.35,
+      "cs_in": 0.275,
+      "od_in": 4.9
+    },
+    {
+      "dash": "425",
+      "designation": "AS568-425",
+      "id_mm": 113.66,
+      "cs_mm": 6.99,
+      "od_mm": 127.64,
+      "id_in": 4.475,
+      "cs_in": 0.275,
+      "od_in": 5.025
+    },
+    {
+      "dash": "426",
+      "designation": "AS568-426",
+      "id_mm": 116.84,
+      "cs_mm": 6.99,
+      "od_mm": 130.82,
+      "id_in": 4.6,
+      "cs_in": 0.275,
+      "od_in": 5.15
+    },
+    {
+      "dash": "427",
+      "designation": "AS568-427",
+      "id_mm": 120.01,
+      "cs_mm": 6.99,
+      "od_mm": 133.99,
+      "id_in": 4.725,
+      "cs_in": 0.275,
+      "od_in": 5.275
+    },
+    {
+      "dash": "428",
+      "designation": "AS568-428",
+      "id_mm": 123.19,
+      "cs_mm": 6.99,
+      "od_mm": 137.17,
+      "id_in": 4.85,
+      "cs_in": 0.275,
+      "od_in": 5.4
+    },
+    {
+      "dash": "429",
+      "designation": "AS568-429",
+      "id_mm": 126.36,
+      "cs_mm": 6.99,
+      "od_mm": 140.34,
+      "id_in": 4.975,
+      "cs_in": 0.275,
+      "od_in": 5.525
+    },
+    {
+      "dash": "430",
+      "designation": "AS568-430",
+      "id_mm": 129.54,
+      "cs_mm": 6.99,
+      "od_mm": 143.52,
+      "id_in": 5.1,
+      "cs_in": 0.275,
+      "od_in": 5.65
+    },
+    {
+      "dash": "431",
+      "designation": "AS568-431",
+      "id_mm": 132.71,
+      "cs_mm": 6.99,
+      "od_mm": 146.69,
+      "id_in": 5.225,
+      "cs_in": 0.275,
+      "od_in": 5.775
+    },
+    {
+      "dash": "432",
+      "designation": "AS568-432",
+      "id_mm": 135.89,
+      "cs_mm": 6.99,
+      "od_mm": 149.87,
+      "id_in": 5.35,
+      "cs_in": 0.275,
+      "od_in": 5.9
+    },
+    {
+      "dash": "433",
+      "designation": "AS568-433",
+      "id_mm": 139.06,
+      "cs_mm": 6.99,
+      "od_mm": 153.04,
+      "id_in": 5.475,
+      "cs_in": 0.275,
+      "od_in": 6.025
+    },
+    {
+      "dash": "434",
+      "designation": "AS568-434",
+      "id_mm": 142.24,
+      "cs_mm": 6.99,
+      "od_mm": 156.22,
+      "id_in": 5.6,
+      "cs_in": 0.275,
+      "od_in": 6.15
+    },
+    {
+      "dash": "435",
+      "designation": "AS568-435",
+      "id_mm": 145.41,
+      "cs_mm": 6.99,
+      "od_mm": 159.39,
+      "id_in": 5.725,
+      "cs_in": 0.275,
+      "od_in": 6.275
+    },
+    {
+      "dash": "436",
+      "designation": "AS568-436",
+      "id_mm": 148.59,
+      "cs_mm": 6.99,
+      "od_mm": 162.57,
+      "id_in": 5.85,
+      "cs_in": 0.275,
+      "od_in": 6.4
+    },
+    {
+      "dash": "437",
+      "designation": "AS568-437",
+      "id_mm": 151.76,
+      "cs_mm": 6.99,
+      "od_mm": 165.74,
+      "id_in": 5.975,
+      "cs_in": 0.275,
+      "od_in": 6.525
+    },
+    {
+      "dash": "438",
+      "designation": "AS568-438",
+      "id_mm": 158.11,
+      "cs_mm": 6.99,
+      "od_mm": 172.09,
+      "id_in": 6.225,
+      "cs_in": 0.275,
+      "od_in": 6.775
+    },
+    {
+      "dash": "439",
+      "designation": "AS568-439",
+      "id_mm": 164.46,
+      "cs_mm": 6.99,
+      "od_mm": 178.44,
+      "id_in": 6.475,
+      "cs_in": 0.275,
+      "od_in": 7.025
+    },
+    {
+      "dash": "440",
+      "designation": "AS568-440",
+      "id_mm": 170.81,
+      "cs_mm": 6.99,
+      "od_mm": 184.79,
+      "id_in": 6.725,
+      "cs_in": 0.275,
+      "od_in": 7.275
+    },
+    {
+      "dash": "441",
+      "designation": "AS568-441",
+      "id_mm": 177.16,
+      "cs_mm": 6.99,
+      "od_mm": 191.14,
+      "id_in": 6.975,
+      "cs_in": 0.275,
+      "od_in": 7.525
+    },
+    {
+      "dash": "442",
+      "designation": "AS568-442",
+      "id_mm": 183.51,
+      "cs_mm": 6.99,
+      "od_mm": 197.49,
+      "id_in": 7.225,
+      "cs_in": 0.275,
+      "od_in": 7.775
+    },
+    {
+      "dash": "443",
+      "designation": "AS568-443",
+      "id_mm": 189.86,
+      "cs_mm": 6.99,
+      "od_mm": 203.84,
+      "id_in": 7.475,
+      "cs_in": 0.275,
+      "od_in": 8.025
+    },
+    {
+      "dash": "444",
+      "designation": "AS568-444",
+      "id_mm": 196.21,
+      "cs_mm": 6.99,
+      "od_mm": 210.19,
+      "id_in": 7.725,
+      "cs_in": 0.275,
+      "od_in": 8.275
+    },
+    {
+      "dash": "445",
+      "designation": "AS568-445",
+      "id_mm": 202.56,
+      "cs_mm": 6.99,
+      "od_mm": 216.54,
+      "id_in": 7.975,
+      "cs_in": 0.275,
+      "od_in": 8.525
+    },
+    {
+      "dash": "446",
+      "designation": "AS568-446",
+      "id_mm": 215.26,
+      "cs_mm": 6.99,
+      "od_mm": 229.24,
+      "id_in": 8.475,
+      "cs_in": 0.275,
+      "od_in": 9.025
+    },
+    {
+      "dash": "447",
+      "designation": "AS568-447",
+      "id_mm": 227.96,
+      "cs_mm": 6.99,
+      "od_mm": 241.94,
+      "id_in": 8.975,
+      "cs_in": 0.275,
+      "od_in": 9.525
+    },
+    {
+      "dash": "448",
+      "designation": "AS568-448",
+      "id_mm": 240.66,
+      "cs_mm": 6.99,
+      "od_mm": 254.64,
+      "id_in": 9.475,
+      "cs_in": 0.275,
+      "od_in": 10.025
+    },
+    {
+      "dash": "449",
+      "designation": "AS568-449",
+      "id_mm": 253.36,
+      "cs_mm": 6.99,
+      "od_mm": 267.34,
+      "id_in": 9.975,
+      "cs_in": 0.275,
+      "od_in": 10.525
+    },
+    {
+      "dash": "450",
+      "designation": "AS568-450",
+      "id_mm": 266.06,
+      "cs_mm": 6.99,
+      "od_mm": 280.04,
+      "id_in": 10.475,
+      "cs_in": 0.275,
+      "od_in": 11.025
+    },
+    {
+      "dash": "451",
+      "designation": "AS568-451",
+      "id_mm": 278.76,
+      "cs_mm": 6.99,
+      "od_mm": 292.74,
+      "id_in": 10.975,
+      "cs_in": 0.275,
+      "od_in": 11.525
+    },
+    {
+      "dash": "452",
+      "designation": "AS568-452",
+      "id_mm": 291.46,
+      "cs_mm": 6.99,
+      "od_mm": 305.44,
+      "id_in": 11.475,
+      "cs_in": 0.275,
+      "od_in": 12.025
+    },
+    {
+      "dash": "453",
+      "designation": "AS568-453",
+      "id_mm": 304.16,
+      "cs_mm": 6.99,
+      "od_mm": 318.14,
+      "id_in": 11.975,
+      "cs_in": 0.275,
+      "od_in": 12.525
+    },
+    {
+      "dash": "454",
+      "designation": "AS568-454",
+      "id_mm": 316.86,
+      "cs_mm": 6.99,
+      "od_mm": 330.84,
+      "id_in": 12.475,
+      "cs_in": 0.275,
+      "od_in": 13.025
+    },
+    {
+      "dash": "455",
+      "designation": "AS568-455",
+      "id_mm": 329.56,
+      "cs_mm": 6.99,
+      "od_mm": 343.54,
+      "id_in": 12.975,
+      "cs_in": 0.275,
+      "od_in": 13.525
+    },
+    {
+      "dash": "456",
+      "designation": "AS568-456",
+      "id_mm": 342.26,
+      "cs_mm": 6.99,
+      "od_mm": 356.24,
+      "id_in": 13.475,
+      "cs_in": 0.275,
+      "od_in": 14.025
+    },
+    {
+      "dash": "457",
+      "designation": "AS568-457",
+      "id_mm": 354.96,
+      "cs_mm": 6.99,
+      "od_mm": 368.94,
+      "id_in": 13.975,
+      "cs_in": 0.275,
+      "od_in": 14.525
+    },
+    {
+      "dash": "458",
+      "designation": "AS568-458",
+      "id_mm": 367.66,
+      "cs_mm": 6.99,
+      "od_mm": 381.64,
+      "id_in": 14.475,
+      "cs_in": 0.275,
+      "od_in": 15.025
+    },
+    {
+      "dash": "459",
+      "designation": "AS568-459",
+      "id_mm": 380.36,
+      "cs_mm": 6.99,
+      "od_mm": 394.34,
+      "id_in": 14.975,
+      "cs_in": 0.275,
+      "od_in": 15.525
+    },
+    {
+      "dash": "460",
+      "designation": "AS568-460",
+      "id_mm": 393.06,
+      "cs_mm": 6.99,
+      "od_mm": 407.04,
+      "id_in": 15.475,
+      "cs_in": 0.275,
+      "od_in": 16.025
+    },
+    {
+      "dash": "461",
+      "designation": "AS568-461",
+      "id_mm": 405.26,
+      "cs_mm": 6.99,
+      "od_mm": 419.24,
+      "id_in": 15.955,
+      "cs_in": 0.275,
+      "od_in": 16.505
+    },
+    {
+      "dash": "462",
+      "designation": "AS568-462",
+      "id_mm": 417.96,
+      "cs_mm": 6.99,
+      "od_mm": 431.94,
+      "id_in": 16.455,
+      "cs_in": 0.275,
+      "od_in": 17.005
+    },
+    {
+      "dash": "463",
+      "designation": "AS568-463",
+      "id_mm": 430.66,
+      "cs_mm": 6.99,
+      "od_mm": 444.64,
+      "id_in": 16.955,
+      "cs_in": 0.275,
+      "od_in": 17.505
+    },
+    {
+      "dash": "464",
+      "designation": "AS568-464",
+      "id_mm": 443.36,
+      "cs_mm": 6.99,
+      "od_mm": 457.34,
+      "id_in": 17.455,
+      "cs_in": 0.275,
+      "od_in": 18.005
+    },
+    {
+      "dash": "465",
+      "designation": "AS568-465",
+      "id_mm": 456.06,
+      "cs_mm": 6.99,
+      "od_mm": 470.04,
+      "id_in": 17.955,
+      "cs_in": 0.275,
+      "od_in": 18.505
+    },
+    {
+      "dash": "466",
+      "designation": "AS568-466",
+      "id_mm": 468.76,
+      "cs_mm": 6.99,
+      "od_mm": 482.74,
+      "id_in": 18.455,
+      "cs_in": 0.275,
+      "od_in": 19.005
+    },
+    {
+      "dash": "467",
+      "designation": "AS568-467",
+      "id_mm": 481.46,
+      "cs_mm": 6.99,
+      "od_mm": 495.44,
+      "id_in": 18.955,
+      "cs_in": 0.275,
+      "od_in": 19.505
+    },
+    {
+      "dash": "468",
+      "designation": "AS568-468",
+      "id_mm": 494.16,
+      "cs_mm": 6.99,
+      "od_mm": 508.14,
+      "id_in": 19.455,
+      "cs_in": 0.275,
+      "od_in": 20.005
+    },
+    {
+      "dash": "469",
+      "designation": "AS568-469",
+      "id_mm": 506.86,
+      "cs_mm": 6.99,
+      "od_mm": 520.84,
+      "id_in": 19.955,
+      "cs_in": 0.275,
+      "od_in": 20.505
+    },
+    {
+      "dash": "470",
+      "designation": "AS568-470",
+      "id_mm": 532.26,
+      "cs_mm": 6.99,
+      "od_mm": 546.24,
+      "id_in": 20.955,
+      "cs_in": 0.275,
+      "od_in": 21.505
+    },
+    {
+      "dash": "471",
+      "designation": "AS568-471",
+      "id_mm": 557.66,
+      "cs_mm": 6.99,
+      "od_mm": 571.64,
+      "id_in": 21.955,
+      "cs_in": 0.275,
+      "od_in": 22.505
+    },
+    {
+      "dash": "472",
+      "designation": "AS568-472",
+      "id_mm": 582.68,
+      "cs_mm": 6.99,
+      "od_mm": 596.66,
+      "id_in": 22.94,
+      "cs_in": 0.275,
+      "od_in": 23.49
+    },
+    {
+      "dash": "473",
+      "designation": "AS568-473",
+      "id_mm": 608.08,
+      "cs_mm": 6.99,
+      "od_mm": 622.06,
+      "id_in": 23.94,
+      "cs_in": 0.275,
+      "od_in": 24.49
+    },
+    {
+      "dash": "474",
+      "designation": "AS568-474",
+      "id_mm": 633.48,
+      "cs_mm": 6.99,
+      "od_mm": 647.46,
+      "id_in": 24.94,
+      "cs_in": 0.275,
+      "od_in": 25.49
+    },
+    {
+      "dash": "475",
+      "designation": "AS568-475",
+      "id_mm": 658.88,
+      "cs_mm": 6.99,
+      "od_mm": 672.86,
+      "id_in": 25.94,
+      "cs_in": 0.275,
+      "od_in": 26.49
+    },
+    {
+      "dash": "901",
+      "designation": "AS568-901",
+      "id_mm": 4.7,
+      "cs_mm": 1.42,
+      "od_mm": 7.54,
+      "id_in": 0.185,
+      "cs_in": 0.056,
+      "od_in": 0.297
+    },
+    {
+      "dash": "902",
+      "designation": "AS568-902",
+      "id_mm": 6.07,
+      "cs_mm": 1.63,
+      "od_mm": 9.33,
+      "id_in": 0.239,
+      "cs_in": 0.064,
+      "od_in": 0.367
+    },
+    {
+      "dash": "903",
+      "designation": "AS568-903",
+      "id_mm": 7.65,
+      "cs_mm": 1.63,
+      "od_mm": 10.91,
+      "id_in": 0.301,
+      "cs_in": 0.064,
+      "od_in": 0.429
+    },
+    {
+      "dash": "904",
+      "designation": "AS568-904",
+      "id_mm": 8.92,
+      "cs_mm": 1.83,
+      "od_mm": 12.58,
+      "id_in": 0.351,
+      "cs_in": 0.072,
+      "od_in": 0.495
+    },
+    {
+      "dash": "905",
+      "designation": "AS568-905",
+      "id_mm": 10.52,
+      "cs_mm": 1.83,
+      "od_mm": 14.18,
+      "id_in": 0.414,
+      "cs_in": 0.072,
+      "od_in": 0.558
+    },
+    {
+      "dash": "906",
+      "designation": "AS568-906",
+      "id_mm": 11.89,
+      "cs_mm": 1.98,
+      "od_mm": 15.85,
+      "id_in": 0.468,
+      "cs_in": 0.078,
+      "od_in": 0.624
+    },
+    {
+      "dash": "907",
+      "designation": "AS568-907",
+      "id_mm": 13.46,
+      "cs_mm": 2.08,
+      "od_mm": 17.62,
+      "id_in": 0.53,
+      "cs_in": 0.082,
+      "od_in": 0.694
+    },
+    {
+      "dash": "908",
+      "designation": "AS568-908",
+      "id_mm": 16.36,
+      "cs_mm": 2.21,
+      "od_mm": 20.78,
+      "id_in": 0.644,
+      "cs_in": 0.087,
+      "od_in": 0.818
+    },
+    {
+      "dash": "909",
+      "designation": "AS568-909",
+      "id_mm": 17.93,
+      "cs_mm": 2.46,
+      "od_mm": 22.85,
+      "id_in": 0.706,
+      "cs_in": 0.097,
+      "od_in": 0.9
+    },
+    {
+      "dash": "910",
+      "designation": "AS568-910",
+      "id_mm": 19.18,
+      "cs_mm": 2.46,
+      "od_mm": 24.1,
+      "id_in": 0.755,
+      "cs_in": 0.097,
+      "od_in": 0.949
+    },
+    {
+      "dash": "911",
+      "designation": "AS568-911",
+      "id_mm": 21.92,
+      "cs_mm": 2.95,
+      "od_mm": 27.82,
+      "id_in": 0.863,
+      "cs_in": 0.116,
+      "od_in": 1.095
+    },
+    {
+      "dash": "912",
+      "designation": "AS568-912",
+      "id_mm": 23.47,
+      "cs_mm": 2.95,
+      "od_mm": 29.37,
+      "id_in": 0.924,
+      "cs_in": 0.116,
+      "od_in": 1.156
+    },
+    {
+      "dash": "913",
+      "designation": "AS568-913",
+      "id_mm": 25.04,
+      "cs_mm": 2.95,
+      "od_mm": 30.94,
+      "id_in": 0.986,
+      "cs_in": 0.116,
+      "od_in": 1.218
+    },
+    {
+      "dash": "914",
+      "designation": "AS568-914",
+      "id_mm": 26.59,
+      "cs_mm": 2.95,
+      "od_mm": 32.49,
+      "id_in": 1.047,
+      "cs_in": 0.116,
+      "od_in": 1.279
+    },
+    {
+      "dash": "916",
+      "designation": "AS568-916",
+      "id_mm": 29.74,
+      "cs_mm": 2.95,
+      "od_mm": 35.64,
+      "id_in": 1.171,
+      "cs_in": 0.116,
+      "od_in": 1.403
+    },
+    {
+      "dash": "918",
+      "designation": "AS568-918",
+      "id_mm": 34.42,
+      "cs_mm": 2.95,
+      "od_mm": 40.32,
+      "id_in": 1.355,
+      "cs_in": 0.116,
+      "od_in": 1.587
+    },
+    {
+      "dash": "920",
+      "designation": "AS568-920",
+      "id_mm": 37.47,
+      "cs_mm": 3.0,
+      "od_mm": 43.47,
+      "id_in": 1.475,
+      "cs_in": 0.118,
+      "od_in": 1.711
+    },
+    {
+      "dash": "924",
+      "designation": "AS568-924",
+      "id_mm": 43.69,
+      "cs_mm": 3.0,
+      "od_mm": 49.69,
+      "id_in": 1.72,
+      "cs_in": 0.118,
+      "od_in": 1.956
+    },
+    {
+      "dash": "928",
+      "designation": "AS568-928",
+      "id_mm": 53.09,
+      "cs_mm": 3.0,
+      "od_mm": 59.09,
+      "id_in": 2.09,
+      "cs_in": 0.118,
+      "od_in": 2.326
+    },
+    {
+      "dash": "932",
+      "designation": "AS568-932",
+      "id_mm": 59.36,
+      "cs_mm": 3.0,
+      "od_mm": 65.36,
+      "id_in": 2.337,
+      "cs_in": 0.118,
+      "od_in": 2.573
+    }
+  ]
+}

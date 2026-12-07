@@ -1,0 +1,42 @@
+# O-Ring Engineering Specs & SI Gland Calculator (`AS568` + `ISO 3601`)
+
+Open-access, machine-readable O-ring dimensional datasets (`CSV` + `JSON`) and a zero-dependency Python SI metric gland-screening calculator maintained by [OXXRING](https://oxxring.com/) (`SICHUANGDA TECHNOLOGY LIMITED`).
+
+## What Is Included
+
+| File | Description |
+|---|---|
+| `data/as568_dimensions_si.csv` & `.json` | **394** nominal AS568 dash numbers (`001`–`475` and `901`–`932`) in both SI (`mm`) and imperial (`in`) units |
+| `data/iso3601_metric_common_si.csv` & `.json` | Standard ISO 3601 metric cross-section series (`1.0–8.0 mm`) and high-frequency industrial metric ID × CS sizes |
+| `data/elastomer_screening_reference.json` | Conservative first-pass screening boundaries for **NBR, EPDM, FKM, VMQ (Silicone), and FFKM** (zero third-party trademarks) |
+| `scripts/groove_calculator.py` | Zero-dependency Python 3 SI calculator for stretch %, squeeze %, ambient fill %, and hot/swollen service gland fill % |
+| `tests/test_groove_calculator.py` | Automated geometry integrity & worked-example verification suite (`python -m unittest`) |
+
+## Quick Start (Python SI Groove Calculator)
+
+Example evaluating an **AS568-214** (`24.99 mm ID × 3.53 mm CS`) static radial seal at `+100 K` temperature rise and `15%` fluid swell:
+
+```bash
+# Compact 4.20 mm groove -> flags 100.2% gland overfill lock
+python scripts/groove_calculator.py --id 24.99 --cs 3.53 --root 25.50 --depth 2.80 --width 4.20 --dt 100 --swell 15
+
+# ISO-style 4.80 mm groove -> 87.7% service fill (SCREENING_OK)
+python scripts/groove_calculator.py --id 24.99 --cs 3.53 --root 25.50 --depth 2.80 --width 4.80 --dt 100 --swell 15
+```
+
+Run verification tests:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+## Interactive Engineering References
+
+- [AS568 & ISO 3601 O-Ring Size Guide](https://oxxring.com/pages/size-guide)
+- [Interactive O-Ring Groove Design Calculator](https://oxxring.com/pages/o-ring-groove-design-calculator)
+- [Elastomer Chemical Compatibility First-Pass Guide](https://oxxring.com/pages/chemical-compatibility)
+- [AS568 O-Ring Catalog](https://oxxring.com/collections/as568-o-rings) ｜ [DIN / ISO 3601 Metric Catalog](https://oxxring.com/collections/din-iso-metric-o-rings)
+
+## Engineering Disclaimer
+
+Nominal dimensions and polymer-family screening notes in this repository are provided strictly as first-pass engineering aids under the MIT License. They do not replace official SAE AS568 / ISO 3601 standard documents, compound-specific technical data sheets (ASTM D395 / D471 / D1329), or assembly-level qualification testing.

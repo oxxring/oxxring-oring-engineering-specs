@@ -1,0 +1,116 @@
+{
+  "dataset": "elastomer_family_screening_reference",
+  "version": "2026.12",
+  "disclaimer": "First-pass polymer-family screening reference ONLY. Compound formulation, cure chemistry, additives, and gland geometry must be verified before application approval.",
+  "reference_url": "https://oxxring.com/pages/chemical-compatibility",
+  "families": [
+    {
+      "iso_1629": "NBR",
+      "name": "Nitrile Butadiene Rubber",
+      "typical_screening_temp_c": [
+        -30,
+        100
+      ],
+      "typical_linear_cte_per_k": 0.00016,
+      "common_screening_domains": [
+        "mineral hydraulic oils",
+        "aliphatic hydrocarbons",
+        "pneumatic air",
+        "water (cold/moderate)"
+      ],
+      "common_exclusions": [
+        "ozone/UV weathering",
+        "ketones",
+        "strong oxidizing acids",
+        "high-temperature steam"
+      ],
+      "formulation_caveat": "Acrylonitrile (ACN) % shifts oil resistance vs. cold flexibility; sulfur vs. peroxide cure alters compression set."
+    },
+    {
+      "iso_1629": "EPDM",
+      "name": "Ethylene Propylene Diene Monomer",
+      "typical_screening_temp_c": [
+        -45,
+        135
+      ],
+      "typical_linear_cte_per_k": 0.00016,
+      "common_screening_domains": [
+        "water and qualified hot water/steam",
+        "ozone and outdoor weathering",
+        "phosphate ester fluids",
+        "dilute acids/alkalis"
+      ],
+      "common_exclusions": [
+        "mineral oils",
+        "petroleum fuels",
+        "hydrocarbon greases",
+        "aromatic solvents"
+      ],
+      "formulation_caveat": "Peroxide-cured grades are strongly favored over sulfur-cured grades for hot water, steam, and low compression set."
+    },
+    {
+      "iso_1629": "FKM",
+      "name": "Fluoroelastomer",
+      "typical_screening_temp_c": [
+        -20,
+        200
+      ],
+      "typical_linear_cte_per_k": 0.00018,
+      "common_screening_domains": [
+        "high-temperature oils and fuels",
+        "aliphatic and aromatic hydrocarbons",
+        "industrial vacuum",
+        "many mineral acids"
+      ],
+      "common_exclusions": [
+        "low-molecular-weight ketones",
+        "esters",
+        "hot anhydrous ammonia",
+        "strong amines",
+        "unverified hot steam (standard grades)"
+      ],
+      "formulation_caveat": "Dipolymer vs. terpolymer, fluorine % (66-70%), and bisphenol vs. peroxide cure strongly alter chemical and cold limits."
+    },
+    {
+      "iso_1629": "VMQ",
+      "name": "Silicone Elastomer",
+      "typical_screening_temp_c": [
+        -55,
+        200
+      ],
+      "typical_linear_cte_per_k": 0.00025,
+      "common_screening_domains": [
+        "wide static thermal swings",
+        "dry heat",
+        "ozone/weathering",
+        "low closure-force static seals"
+      ],
+      "common_exclusions": [
+        "dynamic abrasion/high wear",
+        "petroleum fuels and oils",
+        "high-pressure gas permeation",
+        "steam"
+      ],
+      "formulation_caveat": "Low tear strength limits dynamic use; post-cure state governs compression set and volatile outgassing."
+    },
+    {
+      "iso_1629": "FFKM",
+      "name": "Perfluoroelastomer",
+      "typical_screening_temp_c": [
+        -15,
+        260
+      ],
+      "typical_linear_cte_per_k": 0.00024,
+      "common_screening_domains": [
+        "aggressive multi-chemical streams",
+        "ketones, amines, strong acids/solvents at elevated temperature",
+        "severe chemical process duties"
+      ],
+      "common_exclusions": [
+        "extreme sub-zero service (standard grades)",
+        "unverified cure system in superheated steam/plasma"
+      ],
+      "formulation_caveat": "Not automatically universal across all cure chemistries; higher thermal expansion requires explicit gland-fill verification."
+    }
+  ]
+}
