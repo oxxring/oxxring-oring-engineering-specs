@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use these open O-ring dimensional datasets or the SI gland-fill calculator in engineering documentation, technical papers, or software, please cite this repository."
 type: dataset
 title: "OXXRING Open O-Ring Engineering Specs & SI Gland Calculator (AS568 + ISO 3601)"
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-08"
 license: MIT
 repository-code: "https://github.com/oxxring/oxxring-oring-engineering-specs"

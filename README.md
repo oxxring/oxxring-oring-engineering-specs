@@ -10,10 +10,12 @@ Open-access, machine-readable O-ring dimensional datasets (`CSV` + `JSON`), MLCo
 | `data/iso3601_metric_common_si.csv` & `.json` | Standard ISO 3601 metric cross-section series (`1.0–8.0 mm`) and high-frequency industrial metric ID × CS sizes |
 | `data/elastomer_screening_reference.json` | Conservative first-pass screening boundaries for **NBR, EPDM, FKM, VMQ (Silicone), and FFKM** (zero third-party trademarks) |
 | `scripts/groove_calculator.py` | Zero-dependency Python 3 SI calculator for stretch %, squeeze %, ambient fill %, and hot/swollen service gland fill % |
+| `scripts/iso3601_tolerance.py` | **v1.2.0**: ISO 3601-1 Class B ID/CS tolerance calculator & worst-case squeeze stack-up screener |
+| `scripts/dovetail_and_crossref.py` | **v1.2.0**: Dovetail face-seal groove geometry calculator & nearest AS568/ISO 3601 cross-reference screener |
 | `embed/oxxring-size-converter-widget.html` | Standalone zero-dependency HTML/JS AS568 lookup (all 394 sizes) & squeeze screener for engineering blogs or course pages |
 | `embed/dataset_schema_oxxring_size_guide.jsonld` | Validated `schema.org/Dataset` JSON-LD snippet for Google Dataset Search indexing |
 | `.zenodo.json` & `metadata/croissant_metadata.json` | CERN Zenodo DOI deposit metadata + MLCommons Croissant 1.0 dataset descriptor (SHA-256 verified) for Harvard Dataverse / Figshare / AI ingestion |
-| `tests/` | Automated geometry, metadata checksum, embed widget, and zero-trademark verification suites (`python -m unittest`) |
+| `tests/` | Automated geometry, tolerance, dovetail, cross-reference, metadata checksum, embed widget & zero-trademark verification suites (`python -m unittest`) |
 
 ## Quick Start (Python SI Groove Calculator)
 
@@ -25,6 +27,15 @@ python scripts/groove_calculator.py --id 24.99 --cs 3.53 --root 25.50 --depth 2.
 
 # ISO-style 4.80 mm groove -> 87.7% service fill (SCREENING_OK)
 python scripts/groove_calculator.py --id 24.99 --cs 3.53 --root 25.50 --depth 2.80 --width 4.80 --dt 100 --swell 15
+
+# ISO 3601-1 Class B dimensional tolerance + worst-case squeeze stack-up (v1.2.0)
+python scripts/iso3601_tolerance.py --id 25.00 --cs 3.55 --depth 2.80 --depth-plus 0.05 --stretch 2.0
+
+# Dovetail face-seal groove screening (v1.2.0)
+python scripts/dovetail_and_crossref.py dovetail --cs 3.53 --throat 2.90 --depth 2.80 --angle 60 --dt 80 --swell 8
+
+# Nearest AS568 / ISO 3601 metric size screening (v1.2.0)
+python scripts/dovetail_and_crossref.py crossref --id 25.00 --cs 3.53 --top 5
 ```
 
 Run all verification tests:
@@ -35,7 +46,7 @@ python -m unittest discover -s tests -v
 
 ## Academic Archival & DOI Ready (Zenodo / Harvard Dataverse / Figshare)
 
-- **Zenodo**: Root `.zenodo.json` and `CITATION.cff` (`v1.1.0`) are preconfigured for automatic DataCite Concept & Version DOI minting on GitHub Releases.
+- **Zenodo**: Root `.zenodo.json` and `CITATION.cff` (`v1.2.0`) are preconfigured for automatic DataCite Concept & Version DOI minting on GitHub Releases.
 - **Harvard Dataverse / Figshare / AI Crawlers**: `metadata/croissant_metadata.json` conforms to MLCommons Croissant 1.0 (`schema.org/Dataset`) with SHA-256 file verification.
 
 ## Interactive Engineering References

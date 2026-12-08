@@ -14,7 +14,7 @@ class TestMetadataAndEmbed(unittest.TestCase):
         z = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
         self.assertEqual(z["upload_type"], "dataset")
         self.assertEqual(z["license"], "MIT")
-        self.assertEqual(z["version"], "1.1.0")
+        self.assertEqual(z["version"], "1.2.0")
         self.assertTrue(len(z["related_identifiers"]) >= 3)
 
     def test_croissant_sha256_integrity(self):
@@ -43,7 +43,7 @@ class TestMetadataAndEmbed(unittest.TestCase):
 
     def test_citation_cff_version(self):
         cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-        self.assertIn('version: "1.1.0"', cff)
+        self.assertIn('version: "1.2.0"', cff)
 
 
 if __name__ == "__main__":
