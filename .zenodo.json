@@ -1,0 +1,44 @@
+{
+  "title": "OXXRING Open O-Ring Engineering Specs & SI Gland Calculator (AS568 + ISO 3601)",
+  "upload_type": "dataset",
+  "description": "Open-access, machine-readable SAE AS568 (394 nominal dash sizes, 001-475 and 901-932) and ISO 3601 metric O-ring dimensional datasets in SI (mm) and imperial (in) units, conservative generic elastomer screening boundaries (NBR, EPDM, FKM, VMQ, FFKM), zero-dependency Python 3 SI gland-fill calculator, MLCommons Croissant metadata, and standalone embeddable HTML/JS reference widget. Zero third-party trademarks.",
+  "creators": [
+    {
+      "name": "OXXRING Technical Applications Team",
+      "affiliation": "SICHUANGDA TECHNOLOGY LIMITED, Hong Kong"
+    }
+  ],
+  "keywords": [
+    "O-ring",
+    "AS568",
+    "ISO 3601",
+    "sealing engineering",
+    "elastomer screening",
+    "gland design",
+    "mechanical engineering dataset",
+    "SI units"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.1.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://oxxring.com/pages/size-guide",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.com/pages/o-ring-groove-design-calculator",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.com/pages/chemical-compatibility",
+      "relation": "references",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ]
+}

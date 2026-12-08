@@ -1,6 +1,6 @@
 # O-Ring Engineering Specs & SI Gland Calculator (`AS568` + `ISO 3601`)
 
-Open-access, machine-readable O-ring dimensional datasets (`CSV` + `JSON`) and a zero-dependency Python SI metric gland-screening calculator maintained by [OXXRING](https://oxxring.com/) (`SICHUANGDA TECHNOLOGY LIMITED`).
+Open-access, machine-readable O-ring dimensional datasets (`CSV` + `JSON`), MLCommons Croissant metadata, a zero-dependency Python SI metric gland-screening calculator, and a standalone embeddable lookup widget maintained by [OXXRING](https://oxxring.com/) (`SICHUANGDA TECHNOLOGY LIMITED`).
 
 ## What Is Included
 
@@ -10,7 +10,10 @@ Open-access, machine-readable O-ring dimensional datasets (`CSV` + `JSON`) and a
 | `data/iso3601_metric_common_si.csv` & `.json` | Standard ISO 3601 metric cross-section series (`1.0–8.0 mm`) and high-frequency industrial metric ID × CS sizes |
 | `data/elastomer_screening_reference.json` | Conservative first-pass screening boundaries for **NBR, EPDM, FKM, VMQ (Silicone), and FFKM** (zero third-party trademarks) |
 | `scripts/groove_calculator.py` | Zero-dependency Python 3 SI calculator for stretch %, squeeze %, ambient fill %, and hot/swollen service gland fill % |
-| `tests/test_groove_calculator.py` | Automated geometry integrity & worked-example verification suite (`python -m unittest`) |
+| `embed/oxxring-size-converter-widget.html` | Standalone zero-dependency HTML/JS AS568 lookup (all 394 sizes) & squeeze screener for engineering blogs or course pages |
+| `embed/dataset_schema_oxxring_size_guide.jsonld` | Validated `schema.org/Dataset` JSON-LD snippet for Google Dataset Search indexing |
+| `.zenodo.json` & `metadata/croissant_metadata.json` | CERN Zenodo DOI deposit metadata + MLCommons Croissant 1.0 dataset descriptor (SHA-256 verified) for Harvard Dataverse / Figshare / AI ingestion |
+| `tests/` | Automated geometry, metadata checksum, embed widget, and zero-trademark verification suites (`python -m unittest`) |
 
 ## Quick Start (Python SI Groove Calculator)
 
@@ -24,11 +27,16 @@ python scripts/groove_calculator.py --id 24.99 --cs 3.53 --root 25.50 --depth 2.
 python scripts/groove_calculator.py --id 24.99 --cs 3.53 --root 25.50 --depth 2.80 --width 4.80 --dt 100 --swell 15
 ```
 
-Run verification tests:
+Run all verification tests:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## Academic Archival & DOI Ready (Zenodo / Harvard Dataverse / Figshare)
+
+- **Zenodo**: Root `.zenodo.json` and `CITATION.cff` (`v1.1.0`) are preconfigured for automatic DataCite Concept & Version DOI minting on GitHub Releases.
+- **Harvard Dataverse / Figshare / AI Crawlers**: `metadata/croissant_metadata.json` conforms to MLCommons Croissant 1.0 (`schema.org/Dataset`) with SHA-256 file verification.
 
 ## Interactive Engineering References
 

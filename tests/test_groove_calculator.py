@@ -55,7 +55,7 @@ class TestOpenORingRepo(unittest.TestCase):
     def test_zero_third_party_trademarks(self):
         banned = ["viton", "kalrez", "teflon", "chemraz", "aflas", "simriz", "perlast", "dupont", "chemours"]
         for p in ROOT.rglob("*"):
-            if p.is_file() and p.suffix in {".md", ".json", ".csv", ".py"} and p.name != "test_groove_calculator.py":
+            if p.is_file() and p.suffix in {".md", ".json", ".jsonld", ".html", ".cff", ".csv", ".py"} and p.name != "test_groove_calculator.py":
                 txt = p.read_text(encoding="utf-8").lower()
                 for b in banned:
                     self.assertNotIn(b, txt, f"Found trademark term {b} in {p.name}")

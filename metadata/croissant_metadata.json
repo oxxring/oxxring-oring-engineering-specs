@@ -1,0 +1,88 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/",
+    "sc": "https://schema.org/"
+  },
+  "@type": "sc:Dataset",
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "OXXRING Open O-Ring Engineering Specs (AS568 & ISO 3601)",
+  "description": "Open-access, machine-readable SAE AS568 (394 nominal dash sizes, 001-475 and 901-932) and ISO 3601 metric O-ring dimensional datasets in SI (mm) and imperial (in) units, conservative generic elastomer screening boundaries (NBR, EPDM, FKM, VMQ, FFKM), zero-dependency Python 3 SI gland-fill calculator, MLCommons Croissant metadata, and standalone embeddable HTML/JS reference widget. Zero third-party trademarks.",
+  "version": "1.1.0",
+  "datePublished": "2026-12-08",
+  "license": "https://opensource.org/licenses/MIT",
+  "url": "https://github.com/oxxring/oxxring-oring-engineering-specs",
+  "sameAs": [
+    "https://oxxring.com/pages/size-guide",
+    "https://oxxring.com/pages/o-ring-groove-design-calculator"
+  ],
+  "creator": {
+    "@type": "Organization",
+    "name": "OXXRING (SICHUANGDA TECHNOLOGY LIMITED)",
+    "url": "https://oxxring.com/"
+  },
+  "keywords": [
+    "O-ring",
+    "AS568",
+    "ISO 3601",
+    "sealing engineering",
+    "elastomer screening",
+    "gland design",
+    "mechanical engineering dataset",
+    "SI units"
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/as568_dimensions_si.csv",
+      "name": "as568_dimensions_si.csv",
+      "description": "394 nominal AS568 O-ring dash sizes in SI (mm) and imperial (in)",
+      "contentUrl": "https://raw.githubusercontent.com/oxxring/oxxring-oring-engineering-specs/main/data/as568_dimensions_si.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "e66f38e2234706aabfa701b557b44775de19a81592810fd06c7e38bd88857aee",
+      "contentSize": "19852 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/as568_dimensions_si.json",
+      "name": "as568_dimensions_si.json",
+      "description": "394 nominal AS568 O-ring dash sizes structured JSON",
+      "contentUrl": "https://raw.githubusercontent.com/oxxring/oxxring-oring-engineering-specs/main/data/as568_dimensions_si.json",
+      "encodingFormat": "application/json",
+      "sha256": "d05773f3cf2c7461dce37c08406866c654fcc7e6102a34f50f4bef2fce3e7e0f",
+      "contentSize": "82415 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/iso3601_metric_common_si.csv",
+      "name": "iso3601_metric_common_si.csv",
+      "description": "ISO 3601 common industrial metric O-ring dimensions in mm",
+      "contentUrl": "https://raw.githubusercontent.com/oxxring/oxxring-oring-engineering-specs/main/data/iso3601_metric_common_si.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "b048ee6bda6b6b36017778523bff2597ca3dfe4f51bfe0fc9e956c6c845772d1",
+      "contentSize": "2960 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/iso3601_metric_common_si.json",
+      "name": "iso3601_metric_common_si.json",
+      "description": "ISO 3601 common industrial metric O-ring structured JSON",
+      "contentUrl": "https://raw.githubusercontent.com/oxxring/oxxring-oring-engineering-specs/main/data/iso3601_metric_common_si.json",
+      "encodingFormat": "application/json",
+      "sha256": "9ceb7a9876caebcc60fb10a7d928213395207b88a16ccbe4fa3989ed99ab63ad",
+      "contentSize": "12491 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/elastomer_screening_reference.json",
+      "name": "elastomer_screening_reference.json",
+      "description": "Conservative generic elastomer family screening reference (NBR, EPDM, FKM, VMQ, FFKM)",
+      "contentUrl": "https://raw.githubusercontent.com/oxxring/oxxring-oring-engineering-specs/main/data/elastomer_screening_reference.json",
+      "encodingFormat": "application/json",
+      "sha256": "3e5c97e06f0abb1ec67c2085d20a6e6adf396bb8785a1137903b62870b566fa3",
+      "contentSize": "3916 B"
+    }
+  ]
+}
