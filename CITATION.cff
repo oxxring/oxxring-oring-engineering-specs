@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these open O-ring dimensional datasets or the SI gland-fill calculator in engineering documentation, technical papers, or software, please cite this repository."
+type: dataset
+title: "OXXRING Open O-Ring Engineering Specs & SI Gland Calculator (AS568 + ISO 3601)"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/oxxring/oxxring-oring-engineering-specs"
+url: "https://oxxring.com/"
+authors:
+  - name: "OXXRING Technical Applications Team"
+    affiliation: "SICHUANGDA TECHNOLOGY LIMITED, Hong Kong"
+    email: "support@oxxring.com"
+    website: "https://oxxring.com/"
+keywords:
+  - o-ring
+  - as568
+  - iso-3601
+  - sealing-engineering
+  - elastomer-screening
+  - gland-design
+  - si-units
+abstract: "Machine-readable SAE AS568 (394 nominal dash sizes) and ISO 3601 metric O-ring dimensional tables in SI and imperial units, conservative generic elastomer screening boundaries (NBR, EPDM, FKM, VMQ, FFKM), and a zero-dependency Python 3 SI gland-fill calculator."
