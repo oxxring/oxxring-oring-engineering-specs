@@ -1,5 +1,7 @@
 # O-Ring Engineering Specs & SI Gland Calculator (`AS568` + `ISO 3601`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25010078.svg)](https://doi.org/10.5281/zenodo.25010078)
+
 Open-access, machine-readable O-ring dimensional datasets (`CSV` + `JSON`), MLCommons Croissant metadata, a zero-dependency Python SI metric gland-screening calculator, and a standalone embeddable lookup widget maintained by [OXXRING](https://oxxring.com/) (`SICHUANGDA TECHNOLOGY LIMITED`).
 
 ## What Is Included
@@ -46,7 +48,7 @@ python -m unittest discover -s tests -v
 
 ## Academic Archival & DOI Ready (Zenodo / Harvard Dataverse / Figshare)
 
-- **Zenodo**: Root `.zenodo.json` and `CITATION.cff` (`v1.2.1`) are preconfigured for automatic DataCite Concept & Version DOI minting on GitHub Releases.
+- **Zenodo Permanent DOI (Active)**: Concept DOI (always resolves to latest version): [`10.5281/zenodo.25010078`](https://doi.org/10.5281/zenodo.25010078) ｜ Version `v1.2.1` DOI: [`10.5281/zenodo.25010079`](https://doi.org/10.5281/zenodo.25010079). Root `.zenodo.json` and `CITATION.cff` (`v1.2.1`) auto-mint new DataCite Version DOIs on every GitHub Release.
 - **Harvard Dataverse / Figshare / AI Crawlers**: `metadata/croissant_metadata.json` conforms to MLCommons Croissant 1.0 (`schema.org/Dataset`) with SHA-256 file verification.
 
 ## Interactive Engineering References

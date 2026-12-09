@@ -3,6 +3,7 @@ message: "If you use these open O-ring dimensional datasets or the SI gland-fill
 type: dataset
 title: "OXXRING Open O-Ring Engineering Specs & SI Gland Calculator (AS568 + ISO 3601)"
 version: "1.2.1"
+doi: "10.5281/zenodo.25010078"
 date-released: "2026-12-09"
 license: MIT
 repository-code: "https://github.com/oxxring/oxxring-oring-engineering-specs"

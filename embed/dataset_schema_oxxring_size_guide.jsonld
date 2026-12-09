@@ -4,8 +4,12 @@
   "name": "AS568 & ISO 3601 O-Ring Dimensional Reference Dataset (SI & Imperial)",
   "description": "Machine-readable nominal dimensions for 394 SAE AS568 dash numbers and common ISO 3601 metric O-ring sizes, paired with generic elastomer screening parameters and SI gland-fill calculations.",
   "url": "https://oxxring.com/pages/size-guide",
-  "sameAs": "https://github.com/oxxring/oxxring-oring-engineering-specs",
-  "version": "1.1.0",
+  "identifier": "https://doi.org/10.5281/zenodo.25010078",
+  "sameAs": [
+    "https://github.com/oxxring/oxxring-oring-engineering-specs",
+    "https://doi.org/10.5281/zenodo.25010078"
+  ],
+  "version": "1.2.1",
   "license": "https://opensource.org/licenses/MIT",
   "isAccessibleForFree": true,
   "creator": {
