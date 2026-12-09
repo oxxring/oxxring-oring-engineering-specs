@@ -46,7 +46,7 @@ python -m unittest discover -s tests -v
 
 ## Academic Archival & DOI Ready (Zenodo / Harvard Dataverse / Figshare)
 
-- **Zenodo**: Root `.zenodo.json` and `CITATION.cff` (`v1.2.0`) are preconfigured for automatic DataCite Concept & Version DOI minting on GitHub Releases.
+- **Zenodo**: Root `.zenodo.json` and `CITATION.cff` (`v1.2.1`) are preconfigured for automatic DataCite Concept & Version DOI minting on GitHub Releases.
 - **Harvard Dataverse / Figshare / AI Crawlers**: `metadata/croissant_metadata.json` conforms to MLCommons Croissant 1.0 (`schema.org/Dataset`) with SHA-256 file verification.
 
 ## Interactive Engineering References

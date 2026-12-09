@@ -18,9 +18,9 @@
     "mechanical engineering dataset",
     "SI units"
   ],
-  "license": "MIT",
+  "license": "mit",
   "access_right": "open",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "related_identifiers": [
     {
       "identifier": "https://oxxring.com/pages/size-guide",
